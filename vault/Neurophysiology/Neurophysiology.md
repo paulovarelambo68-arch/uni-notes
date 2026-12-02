@@ -119,8 +119,63 @@
 
 # Movement
 
-- [[Class 3 Notes]] 
+### Reflexes 
 
-## Appetite, thirst, thermoregulation and emotion
+- [[Motor Unit and Reflex Arc]]
+- [[The Stretch Reflex]]
+- [[Inverse Stretch and Withdrawal Reflexes]]
+---
+### Cortical Control of Movement
 
-- [[Emotional Response Class Notes]] 
+- [[Descending Motor Control]]
+- [[Primary Motor Cortex]]
+- [[Premotor Cortex]]
+- [[Upper and Lower Motor Neuron Syndromes]]
+---
+### Basal Ganglia
+
+- [[Basal Ganglia Structure and Role]]
+- [[Direct and Indirect Pathways]]
+- [[Parkinson and Huntington Disease]]
+---
+### Cerebellum
+
+- [[Cerebellum Role and Inputs]]
+- [[Functional Divisions of the Cerebellum]]
+
+# Hypothalamus and Emotion
+
+### Hypothalamus
+
+- [[Hypothalamus Functions and Nuclei]]
+- [[Temperature Control and Fever]]
+- [[Thirst and Fluid Balance]]
+- [[Hunger and Food Intake]]
+---
+### Emotion
+
+- [[Emotion and the Limbic System]]
+- [[Hypothalamus in Emotion and Stress]]
+- [[Amygdala and Fear]]
+- [[Prefrontal Cortex and Emotional Regulation]]
+- [[Post Traumatic Stress Disorder]]
+
+# Memory, Plasticity and Exercise
+
+### Memory and Learning
+
+- [[Memory Systems and the Hippocampus]]
+- [[Synaptic Changes with Use]]
+- [[Long Term Potentiation]]
+---
+### Exercise and Plasticity
+
+- [[Regeneration after Nerve Injury]]
+- [[Exercise and BDNF]]
+- [[Alzheimer Disease]]  
+---
+### Depression and Exercise
+
+- [[Major Depressive Disorder]]
+- [[Pathophysiology of Depression]]
+- [[Exercise and Depression]]
