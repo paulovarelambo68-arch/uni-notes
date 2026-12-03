@@ -37,7 +37,7 @@ A few terms in the table need a plain gloss. ADH, also called vasopressin, is a 
 
 Two more nuclei, the ==dorsomedial nucleus== and the ==mammillary body==, are also labelled on the drawing below. The lateral nuclei lie to the side of the plane of the drawing, so they do not appear on it. Two names are easy to confuse. The ==supraoptic nucleus makes ADH==. The [[The Visual Pathway and Its Targets#Cortical and subcortical targets|suprachiasmatic nucleus]] instead ==keeps the circadian rhythm==, so the two differ in job even though their names differ by only a few letters.
 
-![[HY_slide03_hypothalamic_nuclei.png]]
+![[HY_slide03_hypothalamic_nuclei.png|523]]
 
 The drawing is a side view of the middle of the brain. The hypothalamus is the coloured cluster below the thalamus, with the pituitary gland hanging beneath it and the optic chiasm (O.c.), where the optic nerves cross, in front. Find each nucleus of the table by its label.
 

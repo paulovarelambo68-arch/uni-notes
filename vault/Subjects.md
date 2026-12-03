@@ -2,7 +2,7 @@
 
 ### Semester 1
 
-- [[Neurophysiology]]
+- [[Neurophysiology]] 
 - [[Introduction to Exercise Physiology]] 
 - [[Integrated Physiological Responses to Exercise]] 
 - [[Metabolism and Nutrition]] 

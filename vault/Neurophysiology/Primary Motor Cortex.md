@@ -3,7 +3,9 @@
 
 ### Where it is and how it is built
 
-This section covers where the primary motor cortex sits and which of its cells carry its output. The primary motor cortex is ==Brodmann area 4==, one of the numbered regions in the classic map that divides the cortex by the look of its cells. It lies in the ==precentral gyrus==. This is the ridge of the frontal lobe that runs just in front of the central sulcus, the deep groove that separates the frontal lobe from the parietal lobe.
+The primary motor cortex is ==Brodmann area 4==, one of the numbered regions in the classic map that divides the cortex by the look of its cells. It lies in the ==precentral gyrus==. This is the ridge of the frontal lobe that runs just in front of the central sulcus, the deep groove that separates the frontal lobe from the parietal lobe.
+
+![[1800x1200-what-you-need-to-know-about-the-frontal-lobe-bigbead.webp|477]]
 
 Like the rest of the cortex, the primary motor cortex is built of six layers of cells, stacked from the surface inwards. Its output comes from ==layer 5==, which holds large ==pyramidal cells==, named after the pyramid shape of their cell bodies. The axons of these cells make ==direct connections== to the [[Descending Motor Control#Corticospinal and corticobulbar tracts|corticospinal tract]], the bundle of nerve fibres that carries commands from the cortex down to the spinal cord. In other words, these cells are [[Descending Motor Control#Upper and lower motor neurons|upper motor neurons]], the neurons in the brain that control the motor neurons of the brainstem and spinal cord.
 
@@ -23,7 +25,7 @@ The motor map can be set beside the [[Somatosensory Cortex#The somatotopic map t
 
 ### What its neurons encode
 
-This section covers what the firing of primary motor cortex neurons tells the body to do. The principle is that the area encodes ==purposeful, precise movements==. It controls either an ==individual movement== or a ==sequence of movements that needs multiple muscle groups== working together.
+The principle is that the area encodes ==purposeful, precise movements==. It controls either an ==individual movement== or a ==sequence of movements that needs multiple muscle groups== working together.
 
 The timing of the firing shows that these neurons cause movements rather than follow them. They ==fire 5 to 100 ms before the onset of a movement==, so their activity comes first and the movement comes after. Their commands travel down to the ==alpha motor neurons==, the cells in the spinal cord whose axons reach the muscles, and these make the appropriate muscles contract. A neuron that merely reported a movement would fire after it had started, not before.
 

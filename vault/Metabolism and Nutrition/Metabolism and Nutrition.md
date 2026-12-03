@@ -28,7 +28,7 @@
 ## Glycogen and McArdle Disease
 
 - [[Glycogen and Blood Glucose]] 
-- [[McArdle Disease Cause and Mechanism]]
+- [[McArdle Disease Cause and Mechanism]] 
 - [[McArdle Disease Diagnosis and Management]] 
 ---
 ## Thermoregulation

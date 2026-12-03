@@ -290,6 +290,13 @@ content/<Subject>/audio/<Note>.mp3 + a `narration` frontmatter field → narrati
   connectors opening more than two sentences); read what they flag. Steps are cached in
   `audio/.cache/scripts/` under the note's hash. On 2026-11-23 the stream showed no thinking
   text and each call took 0.5 to 7 minutes; the Metabolism scripts still came out clean.
+  `--effort high` (default max) and `--skip "Heading"` (leave out each section whose heading
+  starts with that text, ignoring case and bold; repeatable) came on 2026-12-03 for the Movement
+  notes, at the author's request: high effort was enough, and their `### Key numbers and names to
+  memorise` lists are not narrated (`--skip "Key numbers"`). Use the same for the later
+  Neurophysiology notes, which have that section too; two older tracks, The Action Potential and
+  The Dark Current and Phototransduction, do read theirs. Non-default options get their own cache
+  folder; `source` still hashes the whole note.
 - **Metabolism and Nutrition** (on the site since 2026-11-23): every index section is listed in
   `publish`, which keeps the class notes above the first heading off. Narrated: Energy Basics,
   ATP and the Fuel Map, Burning Glucose, Fat, Protein and the Whole Picture and Thermoregulation

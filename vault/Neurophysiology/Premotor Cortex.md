@@ -3,7 +3,7 @@
 
 ### What the premotor cortex adds
 
-This section covers what the premotor cortex does beyond the area behind it, and how it is connected. That area is the [[Primary Motor Cortex#What its neurons encode|primary motor cortex]], the strip of cortex that sends the command for each movement. The premotor cortex works at a higher level. It produces ==coordinated contractions across more than one joint==, so its movements are ==more complex than those of the primary motor cortex==. It ==orients the body towards a stimulus==. It also ==selects the movement appropriate to the context== of the action.
+The premotor cortex works at a higher level than the [[Primary Motor Cortex#What its neurons encode|primary motor cortex]], the strip of cortex that sends the command for each movement. It plans movements that need ==coordinated contractions across more than one joint==, so these movements are ==more complex than those organised by the primary motor cortex==. It is also involved in ==orienting the body towards a stimulus==. Finally, it ==selects the movement appropriate to the context== of the action.
 
 These roles set the two areas apart. The primary motor cortex commands a movement. The premotor cortex selects and prepares it beforehand. The premotor cortex matters most while a movement is still new or changing. It is ==most active in the early phases of learning a movement sequence==, and ==when a learned movement has to be modified==.
 
@@ -13,7 +13,7 @@ Once a movement is chosen, the premotor cortex acts on it in three ways. First, 
 
 The premotor cortex has two divisions. The **lateral premotor cortex** lies on the outer surface of the hemisphere. The **medial premotor cortex** lies on the inner surface, where the two hemispheres face each other.
 
-![[MC_slide09_premotor_areas.png]]
+![[MC_slide09_premotor_areas.png|407]]
 
 The lower brain is seen from the side. Look at the lateral premotor areas, which lie just in front of the primary motor cortex and the central sulcus. The upper brain is seen from the midline, so it shows the supplementary motor areas on the inner surface of the hemisphere.
 
@@ -37,18 +37,17 @@ Finally, the lateral premotor cortex contains [[Language and Hemisphere Dominanc
 
 The medial premotor cortex prepares the opposite kind of movement, one generated from inside rather than triggered by a cue. It is also called the **supplementary motor cortex**. It handles ==spontaneous movements== and ==movements performed from memory==.
 
-Its neurons respond to ==sequences of movements==. They even respond to the ==mental rehearsal of a sequence==, which means imagining the sequence without performing it. A complex pattern of finger flexions is a typical example. These neurons ==discharge before the movement begins==, so they prepare the sequence rather than carry it out.
+Its neurons respond to ==sequences of movements==. They even respond to the ==mental rehearsal of a sequence==, which means imagining the sequence without performing it. A complex pattern of finger flexions is a typical example. Like the motor set neurons of the lateral division, they ==discharge before the movement begins==, but here no cue starts them.
 
 ### Lateral against medial
 
 The two divisions differ mainly in what starts the movement, as the table shows.
 
-| | Lateral premotor cortex | Medial premotor cortex |
-|---|---|---|
-| What triggers the movement | An external cue | Internal generation, from memory |
-| Typical task | Visually cued conditional task | Spontaneous movement, learned sequence of finger flexions |
-| Special features | Motor set neurons, mirror motor neurons, Broca's area | Responds to mental rehearsal, discharges before movement onset |
-
+|                            | Lateral premotor cortex                                                           | Medial premotor cortex                                                     |
+| -------------------------- | --------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| What triggers the movement | An external cue                                                                   | Internal generation, from memory                                           |
+| Typical task               | Visually cued conditional task                                                    | Spontaneous movement, learned sequence of finger flexions                  |
+| Special features           | Motor set neurons fire before a cued movement, mirror motor neurons, Broca's area | Neurons fire before a self initiated movement, respond to mental rehearsal |
 ### Key numbers and names to memorise
 
 Premotor cortex, role: ==coordinated contractions of more than one joint==, ==more complex than the primary motor cortex==, ==orients the body towards a stimulus==, ==selects the movement appropriate to the context==.

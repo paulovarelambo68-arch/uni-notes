@@ -3,7 +3,7 @@
 
 ### Three divisions, one design
 
-All three divisions are built on the same plan, so it helps to see that plan first. The cerebellar cortex is the outer layer of the cerebellum, and it is divided by function into three parts. In each part, input first reaches the cortex. The result of its work then leaves the cortex along the ==axons of the Purkinje cells==, the neurons that carry the output of the cerebellar cortex ([[Cerebellum Role and Inputs#Mossy and climbing fibres|Purkinje cells]]). These axons end on a nucleus, and the nucleus passes the signal on to a part of the motor system.
+All three divisions are built on the same plan, so it helps to see that plan first. The cerebellar cortex, the outer layer of the cerebellum, is divided by function into three parts. Each part receives its own input and works on it. The result then leaves along the ==axons of the Purkinje cells==, the neurons that carry the output of the cerebellar cortex ([[Cerebellum Role and Inputs#Mossy and climbing fibres|Purkinje cells]]). These axons end on a nucleus, and the nucleus passes the signal on to a part of the motor system. The result of its work then leaves the cortex along the ==axons of the Purkinje cells==, the neurons that carry the output of the cerebellar cortex ([[Cerebellum Role and Inputs#Mossy and climbing fibres|Purkinje cells]]). These axons end on a nucleus, and the nucleus passes the signal on to a part of the motor system.
 
 The nuclei that receive these axons are of two kinds. Most are ==deep cerebellar nuclei==, clusters of neurons buried inside the cerebellum itself. There are three of them: the ==dentate, the interposed and the fastigial nuclei==. The vestibulocerebellum is the exception, because it sends its output to the ==vestibular nuclei, which lie in the brainstem== and not inside the cerebellum.
 
@@ -17,7 +17,7 @@ Each colour is one division. On the left the divisions are shown in place on the
 
 The first division is the one that works with the cerebral cortex. The **cerebrocerebellum** has its input and output ==particularly with the premotor cortex==. This is the [[Premotor Cortex#What the premotor cortex adds|premotor cortex]], the area of the cerebral cortex that prepares movements.
 
-Its main job is ==motor planning and the timing of sequential movements==. Sequential movements are movements made one after another in a set order, and the cerebrocerebellum makes sure each one starts at the right moment. It also takes part in the ==planning and modulation of voluntary activity==, which means it helps to prepare and adjust the movements we choose to make. Finally, it takes part in the ==storage of procedural memories==. These are [[Memory Systems and the Hippocampus#Implicit and explicit memory|procedural memories]], the memories of how to perform skills.
+Its main job is ==motor planning and the timing of sequential movements==. Sequential movements are movements made one after another in a set order, and the cerebrocerebellum makes sure each one starts at the right moment. It also takes part in the ==planning and modulation of voluntary activity==, which means it helps to prepare and adjust the movements we choose to make. Finally, it takes part in the ==storage of [[Memory Systems and the Hippocampus#Implicit and explicit memory|procedural memories]]==. These are the memories of how to perform skills.
 
 The output of the cerebrocerebellum leaves through the ==dentate nucleus==. From there it reaches the ==premotor cortex==, so the loop serves motor planning.
 
@@ -25,7 +25,7 @@ The output of the cerebrocerebellum leaves through the ==dentate nucleus==. From
 
 The second division works with the spinal cord. The **spinocerebellum** receives its input ==from the spinal cord and from the motor areas== of the cortex. So it hears both what the body is doing and what the cortex intends.
 
-Its job is ==motor execution and the control of muscle tone==. Muscle tone is the slight tension a muscle keeps even at rest. The spinocerebellum also ==coordinates skilled voluntary movement==. It does this by ==comparing the sensory signals coming from the moving body with the ongoing movement, and correcting any deviation==. In other words, it acts while the movement is happening, not before it.
+Its job is ==motor execution and the control of muscle tone==. The spinocerebellum also ==coordinates skilled voluntary movement==. It does this by ==comparing the sensory signals coming from the moving body with the ongoing movement, and correcting any deviation==. In other words, it acts while the movement is happening, not before it.
 
 The output of the spinocerebellum leaves through the ==interposed and fastigial nuclei==. From there it reaches the ==motor cortex and the motor pathways of the brainstem==, so the loop serves motor execution.
 
@@ -33,11 +33,11 @@ The output of the spinocerebellum leaves through the ==interposed and fastigial 
 
 The third division works with the vestibular nuclei. These nuclei lie ==in the medulla== of the brainstem and receive the signals of balance from the inner ear. The **vestibulocerebellum** has its ==main input and output with the vestibular nuclei==.
 
-Its job has three parts. It controls ==balance==. It takes part in ==motor execution through the medial descending tracts==, which are the [[Descending Motor Control#Medial and lateral systems|medial descending tracts]] that control posture and balance. And it controls ==eye movements==.
+Its job has three parts. It controls ==balance==. It takes part in ==motor execution through the [[Descending Motor Control#Medial and lateral systems|medial descending tracts]]== that control posture and balance. And it controls ==eye movements==.
 
 The output of the vestibulocerebellum goes to the vestibular nuclei. From there it reaches ==lower motor neurons in the spinal cord and brainstem==, the neurons that drive the muscles directly.
 
-Set side by side, the three output routes differ in where they lead and what they serve. The dentate nucleus leads to the premotor cortex, for planning. The interposed and fastigial nuclei lead to the motor cortex and the brainstem, for execution. The vestibular nuclei lead to lower motor neurons, for balance.
+>Set side by side, the three output routes differ in where they lead and what they serve. The dentate nucleus leads to the premotor cortex, for planning. The interposed and fastigial nuclei lead to the motor cortex and the brainstem, for execution. The vestibular nuclei lead to lower motor neurons, for balance. 
 
 ![[CB_slide12_cerebellar_outputs.png]]
 
@@ -45,7 +45,7 @@ Read each column from top to bottom. The top box is the division of the cerebell
 
 ### Lesions and ataxia
 
-Because each division has its own job, damage to each division gives its own signs. Lesions of the cerebellum cause a syndrome of movement incoordination called **ataxia**. The signs appear ==on the same side of the body as the lesion== (ipsilateral). Past pointing, one of these signs, means that ==the hand misses the target it reaches for==.
+Because each division has its own job, damage to each division gives its own signs. Lesions of the cerebellum cause a syndrome of movement incoordination called **ataxia**. The signs appear ==on the same side of the body as the lesion== (ipsilateral). One sign in the table below needs explaining first. In **past pointing**, a person reaches for an object and ==the hand misses the target==, going past it instead of stopping on it.
 
 | Division | Signs of damage |
 |---|---|

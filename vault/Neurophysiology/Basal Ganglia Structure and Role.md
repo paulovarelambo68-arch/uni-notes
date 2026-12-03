@@ -3,7 +3,7 @@
 
 ### What the basal ganglia do
 
-This section sets out the job of the basal ganglia and how they reach the rest of the motor system. Their role is ==shaping and refining movement==, and it has three parts.
+Its role is ==shaping and refining movement==, and it has three parts.
 
 The first part is selection. The basal ganglia ==facilitate a single target movement while broadly inhibiting competing motor activities==. In other words, they let the intended movement through and hold back the others that could get in its way.
 
@@ -47,7 +47,7 @@ The output works by holding the thalamus back. Some nuclei of the thalamus ==fir
 
 The output also reaches the midbrain. Through the [[The Visual Pathway and Its Targets#Cortical and subcortical targets|superior colliculus]], a midbrain structure that turns the head and eyes towards a target, the basal ganglia ==control head movement==.
 
-![[BG_slide06_basal_ganglia_outputs.png]]
+![[BG_slide06_basal_ganglia_outputs.png|479]]
 
 This is a slice through one half of the brain. Find the caudate and the putamen, with the two segments of the globus pallidus beside them, then the subthalamic nucleus and, above, the VA/VL nuclei of the thalamus that the output holds back. At the bottom, the substantia nigra pars reticulata sends its line to the superior colliculus, which is the route for head movement.
 

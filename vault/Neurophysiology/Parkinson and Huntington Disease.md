@@ -15,9 +15,7 @@ In the indirect pathway, the striatum inhibits the globus pallidus external segm
 
 Both changes push the same way, because both raise the output of the GPi. The GPi now sends ==more tonic inhibition to the thalamus==. The thalamus therefore sends ==decreased excitation to the cortex==. The motor cortex is driven too weakly, so Parkinson disease is a **hypokinetic** disorder, which means a disorder with too little movement.
 
-![[BG_slide14_parkinson_circuit.png]]
-
-This is the normal circuit diagram with a word beside each connection that has changed. The substantia nigra is marked Degenerated. Follow Increased from the striatum to the external segment, Diminished from the striatum to the internal segment and Increased from the subthalamic nucleus, then More tonic inhibition of the thalamus and Decreased excitation of the cortex.
+![[BG_slide14_parkinson_circuit.png|563]]
 
 This lack of drive to the cortex shows in a set of typical signs.
 
@@ -39,7 +37,7 @@ The circuit then changes step by step. The GPe loses the inhibition it normally 
 
 With its brake weakened, the motor cortex is ==activated by inappropriate signals==, which no movement plan asked for. These signals produce ==rapid, jerky movements== that the person does not intend.
 
-![[BG_slide17_huntington_circuit.png]]
+![[BG_slide17_huntington_circuit.png|553]]
 
 Here the connection from the striatum to the external segment is the one marked Degenerated. Follow Increased from the external segment to the subthalamic nucleus and Diminished from there to the internal segment. Then read Less tonic inhibition of the thalamus and Increased excitation of the cortex, the reverse of the Parkinson diagram.
 

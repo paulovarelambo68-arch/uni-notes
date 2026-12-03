@@ -28,7 +28,7 @@ The direct pathway is the shortest route through the basal ganglia, and it is th
 
 Counting the inhibitory steps is a quick way to check the result. There are ==two inhibitory steps in a row==, from striatum to GPi and from GPi to thalamus. Two inhibitions make a release, so the ==net effect on the thalamus is excitation==. The direct pathway therefore sends ==an excitatory signal that facilitates the target movement==.
 
-![[BG_slide08_direct_pathway.png]]
+![[BG_slide08_direct_pathway.png|496]]
 
 Start at Cerebral cortex and follow the arrows round to Frontal cortex, reading a plus sign as excites and a minus sign as inhibits. The words in brackets say whether a connection fires in bursts (transient) or all the time (tonic). Only the connection from the globus pallidus to the thalamus is tonic, and it is the brake that this pathway releases.
 
@@ -46,7 +46,7 @@ Counting the inhibitory steps gives the result again. There are ==three inhibito
 
 The two segments of the globus pallidus are easy to confuse, because both are inhibitory and both fire tonically. The ==GPi is the output brake==, which inhibits the thalamus directly. The ==GPe is a station of the indirect pathway==, which inhibits the STN.
 
-![[BG_slide10_indirect_pathway.png]]
+![[BG_slide10_indirect_pathway.png|575]]
 
 The yellow area marks the indirect pathway, from Caudate/Putamen down to the external segment, on to the subthalamic nucleus and back up to the internal segment. The arrow from Caudate/Putamen straight to the internal segment is the direct pathway. The two dopamine receptors are labelled D1, with a plus sign, and D2, with a minus sign.
 
@@ -63,11 +63,11 @@ Set next to each other, the two pathways differ at every point.
 | Effect on movement | Facilitates the target movement | Broadly inhibits other motor activity |
 | Dopamine receptor | D1 | D2 |
 
-The two pathways work at the same time, on different parts of the motor activity. The direct pathway acts on a ==focused centre==, where it ==activates the intended motor programme==. The indirect pathway, through the STN, acts on a ==broad surround==, where it ==suppresses competing motor programmes==. The ==balance between the direct and indirect pathways== is what facilitates the intended movement.
+The two pathways work at the same time, on different parts of the motor activity. The direct pathway acts on a ==focused centre==, where it ==activates the intended motor programme==. The indirect pathway, through the STN, acts on a ==broad surround==, where it ==suppresses competing motor programmes==. The ==balance between the direct and indirect pathways== is what facilitates the intended movement. 
 
 ### Dopamine tips the balance
 
-Dopamine is the signal that shifts the balance between the two pathways. It comes from the ==substantia nigra pars compacta (SNpc)== and acts on the striatum. It has opposite effects on the two groups of striatal neurons, because each group carries a different dopamine receptor.
+Dopamine is the signal that shifts the balance between the two pathways. It comes from the ==substantia nigra pars compacta (SNpc)== and acts on the striatum. It has opposite effects on the two groups of striatal neurons, because each group carries a different dopamine receptor. 
 
 These [[Neurotransmitter Receptors#Metabotropic Receptors|D1 and D2 receptors]] work by changing the level of **cAMP**, a messenger molecule inside the cell. On direct pathway neurons, dopamine acts through ==D1 receptors==, which ==raise cAMP== and excite the neuron. So dopamine ==facilitates the direct pathway==. On indirect pathway neurons, dopamine acts through ==D2 receptors==, which ==lower cAMP== and inhibit the neuron. So dopamine ==inhibits the indirect pathway==.
 

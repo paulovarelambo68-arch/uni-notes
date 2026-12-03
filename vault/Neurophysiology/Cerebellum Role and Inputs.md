@@ -3,7 +3,7 @@
 
 ### What the cerebellum does
 
-This section covers what the cerebellum is for and what goes wrong when it is damaged. The cerebellum ==regulates movement and posture indirectly==. It does not send commands to the muscles itself. Instead it ==adjusts the output of the motor pathways==, sending its corrections to the motor areas that do issue the command. In this way it forms a [[Descending Motor Control#Two loops that adjust the command|loop back to the cortex]] that adjusts each command.
+The cerebellum ==regulates movement and posture indirectly==. It does not send commands to the muscles itself. Instead it ==adjusts the output of the motor pathways==, sending its corrections to the motor areas that do issue the command. In this way it forms a [[Descending Motor Control#Two loops that adjust the command|loop back to the cortex]] that adjusts each command.
 
 This adjustment serves three functions. First, it ==improves the accuracy of movement==, so that a movement goes where it was aimed. Second, it is ==needed for motor learning==, the process by which a movement becomes smoother and more precise with practice. Third, it works on the same side of the body. This is called **ipsilateral** control, which means that the left half of the cerebellum serves the left side of the body and the right half serves the right side.
 
@@ -23,7 +23,7 @@ Most of this input does not go straight to the cerebellum. It first arrives in =
 
 The dorsal nucleus of Clarke is often called [[Clarke's nucleus]]. Together with the external cuneate nucleus, it sends the information from the body to the cerebellum along the [[Ascending Tracts#Other Ascending Tracts|spinocerebellar tracts]], the pathways that carry signals from the body to the cerebellum.
 
-![[CB_slide03_cerebellar_inputs.png]]
+![[CB_slide03_cerebellar_inputs.png|457]]
 
 Follow the blue lines. They leave the frontal and parietal cortex, end in the pontine nuclei, and from there fibres cross over to the cerebellar cortex. The labels lower down name the other relays: the inferior olive, the external cuneate nucleus, the dorsal nucleus of Clarke and the vestibular nuclei.
 

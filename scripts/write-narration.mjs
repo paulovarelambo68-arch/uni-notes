@@ -2,7 +2,10 @@
 // Writes narration scripts (audio/<Subject>/<Note>.md) from vault notes with Claude, the way
 // AGENTS.md asks: a writer, then separate fidelity and listenability reviewers, then a revision.
 //   node scripts/write-narration.mjs "<Subject>/<Note>" [...] [--voice irish-female|irish-male]
-// Then `npm run audio` makes the tracks. Several notes run in parallel.
+//     [--effort max|xhigh|high|medium|low] [--skip "Heading" ...]
+// Then `npm run audio` makes the tracks. Several notes run in parallel. --effort defaults to max.
+// --skip leaves out the section under each heading that starts with that text (ignoring case and
+// bold), e.g. --skip "Key numbers" for the lists of numbers to memorise; it can be repeated.
 // Needs CLAUDE_PROXY_API_KEY (and CLAUDE_PROXY_BASE_URL, default https://api.anthropic.com) in
 // .env or the environment. Each step is cached in audio/.cache/scripts/ under the note's hash,
 // so a failed run resumes where it stopped and an edited note starts over.
@@ -22,6 +25,10 @@ const EXAMPLE_SCRIPT = path.join(
 const args = process.argv.slice(2)
 const voiceAt = args.indexOf("--voice")
 const voice = voiceAt >= 0 ? args.splice(voiceAt, 2)[1] : "irish-female"
+const effortAt = args.indexOf("--effort")
+const effort = effortAt >= 0 ? args.splice(effortAt, 2)[1] : "max"
+const skips = []
+for (let i; (i = args.indexOf("--skip")) >= 0; ) skips.push(args.splice(i, 2)[1].toLowerCase())
 if (!args.length) fail('usage: node scripts/write-narration.mjs "<Subject>/<Note>" [--voice name]')
 
 loadDotEnv()
@@ -63,9 +70,14 @@ async function write(arg) {
   const title = rest.join("/")
   const noteFile = path.join(ROOT, "vault", subject, `${title}.md`)
   if (!title || !fs.existsSync(noteFile)) throw new Error(`no note at vault/${subject}/${title}.md`)
-  const note = fs.readFileSync(noteFile, "utf8")
-  const source = crypto.createHash("sha1").update(note).digest("hex").slice(0, 12)
-  const cache = path.join(ROOT, "audio/.cache/scripts", subject, `${title} ${source}`)
+  const full = fs.readFileSync(noteFile, "utf8")
+  // `source` hashes the whole note, so the build can tell when the note changed.
+  const source = crypto.createHash("sha1").update(full).digest("hex").slice(0, 12)
+  const note = skipSections(full)
+  // Options other than the defaults get their own cache folder.
+  const options = effort === "max" && !skips.length ? "" : JSON.stringify({ effort, skips })
+  const suffix = options ? ` ${crypto.createHash("sha1").update(options).digest("hex").slice(0, 6)}` : ""
+  const cache = path.join(ROOT, "audio/.cache/scripts", subject, `${title} ${source}${suffix}`)
   fs.mkdirSync(cache, { recursive: true })
   const step = async (name, make) => {
     const file = path.join(cache, `${name}.md`)
@@ -121,6 +133,28 @@ async function write(arg) {
   for (const problem of check(body, note, title)) console.log(`  check: ${problem}`)
 }
 
+// The note without the sections --skip names: from such a heading to the next heading of the
+// same or a higher level.
+function skipSections(note) {
+  if (!skips.length) return note
+  const out = []
+  let skipping = 0 // level of the heading being skipped, 0 when not skipping
+  for (const line of note.split("\n")) {
+    const h = line.match(/^(#{1,6})\s+(.*)$/)
+    if (h) {
+      if (skipping && h[1].length > skipping) continue
+      skipping = 0
+      const text = h[2].replace(/\*\*|__/g, "").trim().toLowerCase()
+      if (skips.some((s) => text.startsWith(s))) {
+        skipping = h[1].length
+        continue
+      }
+    }
+    if (!skipping) out.push(line)
+  }
+  return out.join("\n")
+}
+
 // Mechanical checks of the rules a reader can miss: section titles, sentence length, symbols,
 // figure mentions and connectors. Printed as warnings; read the lines they name.
 function check(script, note, title) {
@@ -169,7 +203,7 @@ async function call(system, user, label) {
           model: MODEL,
           max_tokens: 128000, // max effort can think for 100K tokens; less made requests fail
           thinking: { type: "adaptive" },
-          output_config: { effort: "max" },
+          output_config: { effort },
           stream: true,
           system,
           messages: [{ role: "user", content: user }],

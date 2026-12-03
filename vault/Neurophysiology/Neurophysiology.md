@@ -136,7 +136,7 @@
 
 - [[Basal Ganglia Structure and Role]]
 - [[Direct and Indirect Pathways]]
-- [[Parkinson and Huntington Disease]]
+- [[Parkinson and Huntington Disease]] 
 ---
 ### Cerebellum
 

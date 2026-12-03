@@ -45,7 +45,7 @@ The two signals differ mainly in how large a change they need. Osmolality is the
 
 Both signals lead to the same answers, drinking and the release of ADH, which is why the whole response can be drawn as one chart.
 
-![[HY_slide17_thirst_flow_chart.png]]
+![[HY_slide17_thirst_flow_chart.png|401]]
 
 Two columns start at the top of the chart. On the left is a rise in plasma osmolality, and on the right is a fall in plasma volume, marked as the minor stimulus. Both reach the hypothalamic thirst centre, drinking then lowers plasma osmolality, and the red line back to the top shows the negative feedback.
 
