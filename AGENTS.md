@@ -403,6 +403,33 @@ against the notes and evened out like the others. At max effort a request this s
 task budget (`output_config.task_budget`), or it can spend all 128K output tokens thinking.
 Both have `mode: exam`, so they run as exams (below), not as practice.
 
+Neurophysiology (2026-12-04) has one test note per `#` section, `MCQs – <Section>`, listed at
+the end of the section under `### Test <Section>` (the author's wording), so the sidebar shows
+"Test Hearing > MCQs". Each note holds four tests of ten, `# MCQ 1` to `# MCQ 4` (several tests
+in one note, below). The author asked that they come from the lecture slides, not the notes, in
+the style of the module's past paper (`Practice multiple choice questions (2).pdf` in
+~/Downloads, SI209 2014/15), with short explanations linked to the note section. The slides are
+in ~/Downloads: `neuronesglia3sci2627.pdf`; `Somatosensory, modalities and sensory ctx.pdf` and
+`Pain.pdf`; `vision3Sci2627.pdf`; `hearinglanguage2627.pdf`; `sleep2627.pdf`; `Reflexes.pdf`,
+`Motor Cortex.pdf`, `Basal ganglia.pdf` and `Cerebellum.pdf`; `Appetite, thirst and
+thermoregulation.pdf` and `Emotion .pdf`; `memory2627.pdf`, `exercise plasticity2627.pdf` and
+`Depression and Exercise ET1515.pdf`. `scripts/write-tests.mjs` wrote them with Claude Opus 5.5
+at high effort on the author's proxy: the slides and the sample go in as PDF documents (cached,
+so later steps cost a tenth), the writer gets only an outline of the notes (headings and
+highlighted terms) to choose links, and the right answers' letters are assigned in advance (ten
+per letter per section, no runs or cycles). A reviewer then checks every question against the
+slides. Told to avoid long right answers, both overshot: the right option came out the longest
+in 0 to 4 of 40 and the shortest in up to 12, a cue of its own. Making right options longer
+failed (the edits added cues: only the right sequence kept its last step, numbers spelled out,
+distractors from outside the slides), so a trim step instead shortens wrong options that stand
+out as the longest (the code rejects any edit to the right option), and an edit check keeps,
+reverts or fixes each trimmed question. In the end the right option is at least tied for the
+longest in 100 of 320 questions; 62 still have a visibly longer wrong option. Steps are cached in
+`.generated/tests/<Subject>/<Section> <hash>/` (`draft`, `final`, `trimmed`, `trim-checked`),
+and `render()` writes `.generated/tests/<Subject>/MCQs – <Section>.md`, which was copied into the
+Obsidian folder. One hand edit, in its `trim-checked.json`: Vision MCQ 2 Q10 (V4) had the only
+four-item right option.
+
 - **Options appear in the order written**; nothing shuffles them, so spread the right answers
   over the letters when writing a test. The cardiovascular `MCQ 1`–`3` arrived with the right
   answer first in 63 of 72 questions and had their option lines moved (not retyped) to about
@@ -470,6 +497,12 @@ Both have `mode: exam`, so they run as exams (below), not as practice.
   2.2 ≥ 50, Third ≥ 45, Pass ≥ 40, Fail; colours set per band for light and dark themes), a
   message picked by score from the band's list, and only the wrong or blank questions with
   their explanation cloned from the hidden callout (links kept; cloned links get no popover).
+- **Several tests in one note** (practice mode only): when the note's top heading level sits
+  above the questions' headings (`# MCQ 1` over `## question`; the build moves a note's top
+  heading to h2, so the transformer finds the level with `testLevel()`, not by tag), each such
+  heading is followed by a `section.pt-test` with its own bar, numbering from 1, results and
+  saved answers (`practice-test:<pathname>#<heading id>`); "Start again" clears only that test.
+  No other practice test mixes heading levels, so they are unchanged.
 - **Not built:** numeric questions (`answer:`/`tolerance:` lines were the original sketch).
 
 ## Checking a change

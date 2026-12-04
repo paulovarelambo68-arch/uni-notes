@@ -1,6 +1,7 @@
 // Practice test behaviour. Runs on every page; sets up the test when the page has one (the
 // markup comes from plugins/practice-test/transformer.js). Answers are kept per page in
-// localStorage["practice-test:<pathname>"], keyed by a hash of each question. The site is a
+// localStorage["practice-test:<pathname>"], keyed by a hash of each question (a note holding
+// several tests, each a section.pt-test, keeps each under "practice-test:<pathname>#<test>"). The site is a
 // single-page app, so this re-runs on every "nav" event and tears the previous test down in
 // window.addCleanup (one listener, bound with an AbortController, since the page swap can
 // reuse DOM elements).
@@ -31,21 +32,29 @@
     items.length < 2 ? items.join("") : items.slice(0, -1).join(", ") + " and " + items.at(-1)
 
   function setup() {
-    const bar = [...document.querySelectorAll(".pt-bar")].find(
+    const bars = [...document.querySelectorAll(".pt-bar")].filter(
       (el) => !el.closest(".popover, .search-space"),
     )
-    if (!bar) return teardown()
+    if (!bars.length) return teardown()
     if (window.addCleanup) window.addCleanup(teardown)
-    if (active && active.bar === bar && active.path === location.pathname) return
+    if (active && active.bar === bars[0] && active.path === location.pathname) return
     teardown()
 
-    const page = bar.parentElement
-    if (bar.dataset.ptMode === "exam") {
-      const abort = setupExam(bar, page)
-      if (abort) active = { bar, path: location.pathname, abort }
-      return
-    }
-    const key = "practice-test:" + location.pathname
+    const aborts = bars
+      .map((bar) =>
+        bar.dataset.ptMode === "exam"
+          ? setupExam(bar, bar.parentElement)
+          : setupPractice(bar, bar.parentElement),
+      )
+      .filter(Boolean)
+    if (aborts.length) active = { bar: bars[0], path: location.pathname, aborts }
+  }
+
+  // One practice test: its bar, the questions beside it and its results, all children of `page`
+  // (the article, or the section.pt-test of one of several tests in a note).
+  function setupPractice(bar, page) {
+    const part = page.dataset.ptTest
+    const key = "practice-test:" + location.pathname + (part ? "#" + part : "")
     const read = (value) => {
       try {
         const answers = JSON.parse(value)
@@ -71,7 +80,7 @@
         verdict: el.querySelector(".pt-feedback .callout-title-inner > p"),
       }
     })
-    if (questions.length === 0) return
+    if (questions.length === 0) return null
     const byElement = new Map(questions.map((q) => [q.el, q]))
     const results = page.querySelector(":scope > .pt-results")
     const abort = new AbortController()
@@ -221,7 +230,8 @@
           clear(wrong)
           goTo(wrong[0])
         } else if (btn.classList.contains("pt-reset")) {
-          if (!confirm("Clear all your answers and start again?")) return
+          const what = part ? "your answers to this test" : "all your answers"
+          if (!confirm("Clear " + what + " and start again?")) return
           clear(questions)
           goTo(questions[0])
         }
@@ -238,7 +248,7 @@
     )
 
     load(read(store.get(key)))
-    active = { bar, path: location.pathname, abort }
+    return abort
   }
 
   // On phones the sidebar is a sticky bar across the top, so leave room for it.
@@ -541,7 +551,7 @@
 
   function teardown() {
     if (!active) return
-    active.abort.abort()
+    for (const abort of active.aborts) abort.abort()
     active = null
   }
 

@@ -13,7 +13,10 @@ import crypto from "node:crypto"
 // heading is the question, anything between it and the list belongs to the question, the list
 // items are the options ([x] marks the right ones; more than one makes it "select all that
 // apply"), and whatever follows the list is the explanation. Other headings stay as they are and
-// group the questions. Behaviour: components/practice-test.inline.js.
+// group the questions. In a practice test (not an exam), each heading of the top level, when
+// the questions sit under headings below it (`# MCQ 1` over `## question`; the build moves a
+// note's top heading to h2), starts a test of its own, with its own numbering, score bar, results and saved answers, so
+// one note can hold several tests. Behaviour: components/practice-test.inline.js.
 
 const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 
@@ -247,10 +250,13 @@ function buildTest(tree, warn, exam) {
   const footnotes = tree.children.filter(isFootnotes)
   const out = []
   const used = new Map()
+  const split = exam ? null : testLevel(nodes)
   let count = 0
+  let number = 0
   let i = 0
   while (i < nodes.length) {
     const node = nodes[i]
+    if (split && node.tagName === split) number = 0
     if (!isHeading(node)) {
       out.push(node)
       i++
@@ -279,15 +285,75 @@ function buildTest(tree, warn, exam) {
       if (o.dropped) warn(`${stem}: option ${letter} has a list, quote or other block, left out`)
     })
     count++
+    number++
     const id = questionId(node, options, used)
     out.push(
-      question(node, section.slice(0, at), options, section.slice(at + 1), count, id, exam),
+      question(node, section.slice(0, at), options, section.slice(at + 1), number, id, exam),
     )
   }
   if (count === 0) return 0
 
+  const tests = split ? splitTests(out, split) : null
+  if (tests) {
+    tree.children = [...tests, ...footnotes]
+    return count
+  }
+  // The bar goes under the note's introduction, right above the first heading.
+  const first = out.findIndex((n) => isHeading(n) || classes(n).includes("pt-question"))
+  out.splice(Math.max(first, 0), 0, scoreBar(count, exam))
+  tree.children = [...out, results(exam), ...footnotes]
+  return count
+}
+
+const isQuestion = (node) => classes(node).includes("pt-question")
+
+const level = (node) => Number(node.tagName.slice(1))
+
+// The tag of the headings that start separate tests ("h2"), or null: the top heading level of
+// the note, if it is above every question's heading.
+function testLevel(nodes) {
+  let top = 7
+  let questions = 7
+  nodes.forEach((node, i) => {
+    if (!isHeading(node)) return
+    let end = i + 1
+    while (end < nodes.length && !isHeading(nodes[end]) && !isElement(nodes[end], "hr")) end++
+    if (nodes.slice(i + 1, end).some(isTaskList)) questions = Math.min(questions, level(node))
+    else top = Math.min(top, level(node))
+  })
+  return top < questions && questions < 7 ? `h${top}` : null
+}
+
+// Several tests in one note: each heading of the split level with questions under it is
+// followed by a section.pt-test holding its own bar, the questions up to the next such
+// heading, and its own results. Returns null if no heading has questions under it.
+function splitTests(out, tag) {
+  const starts = out.flatMap((n, i) => (isElement(n, tag) ? [i] : []))
+  const groups = starts.map((s, k) => out.slice(s, starts[k + 1] ?? out.length))
+  if (!groups.some((g) => g.some(isQuestion))) return null
+  const result = out.slice(0, starts[0])
+  for (const [heading, ...rest] of groups) {
+    const n = rest.filter(isQuestion).length
+    if (n === 0) {
+      result.push(heading, ...rest)
+      continue
+    }
+    const name = toText(heading).trim()
+    result.push(
+      heading,
+      h("section", { className: ["pt-test"], dataPtTest: heading.properties?.id ?? name }, [
+        scoreBar(n, false),
+        ...rest,
+        results(false),
+      ]),
+    )
+  }
+  return result
+}
+
+function scoreBar(count, exam) {
   const noun = count === 1 ? "question" : "questions"
-  const bar = h(
+  return h(
     "div",
     { className: ["pt-bar"], dataPtTotal: String(count), ...(exam ? { dataPtMode: "exam" } : {}) },
     [
@@ -305,20 +371,17 @@ function buildTest(tree, warn, exam) {
       actions(exam),
     ],
   )
-  // Not a live region: it changes on load too. The final score is announced with the verdict
-  // of the last question answered (in an exam, by the results' own status line).
-  const results = exam
+}
+
+// Not a live region: it changes on load too. The final score is announced with the verdict
+// of the last question answered (in an exam, by the results' own status line).
+const results = (exam) =>
+  exam
     ? examResults()
     : h("section", { className: ["pt-results"], hidden: true }, [
         h("div", { className: ["pt-score"] }),
         actions(false),
       ])
-  // The bar goes under the note's introduction, right above the first heading.
-  const first = out.findIndex((n) => isHeading(n) || classes(n).includes("pt-question"))
-  out.splice(Math.max(first, 0), 0, bar)
-  tree.children = [...out, results, ...footnotes]
-  return count
-}
 
 export const PracticeTestTransformer = () => ({
   name: "PracticeTest",
