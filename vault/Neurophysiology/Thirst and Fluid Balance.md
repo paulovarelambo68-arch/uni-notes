@@ -23,7 +23,7 @@ When the plasma becomes too concentrated, the osmoreceptors send signals to the 
 
 This signal has two effects. The first is that it ==increases the thirst response and promotes fluid intake==, so the person drinks. The second is that ADH acts on the kidney, which is how [[Exercise in Heat and Cold#2. Hormones that save water and salt|ADH]] saves water. It ==increases the water permeability of the distal convoluted tubule== of the kidney by way of the water channel ==aquaporin 2==. Water then passes from the tubule back into the blood instead of leaving in the urine.
 
-This ==reabsorption of water== dilutes the plasma, so ==plasma osmolality falls==. The fall removes the stimulus that started the chain. This is negative feedback, because the response switches itself off once the plasma is back to normal.
+This ==reabsorption of water== dilutes the plasma, so ==plasma osmolality falls==. The fall removes the stimulus that started the chain. This is negative feedback.
 
 The chain can fail at the hormone step. ==Reduced or absent secretion of ADH== causes ==diabetes insipidus==, in which the kidney cannot keep water. Despite the shared name, diabetes insipidus has nothing to do with insulin. It is a different disease from the diabetes that involves insulin.
 

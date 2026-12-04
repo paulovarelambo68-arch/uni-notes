@@ -17,7 +17,7 @@ Emotion does not come from one brain area. It comes from the limbic system, whic
 
 The cerebral cortex contributes three members: the ==cingulate cortex==, the ==parahippocampal gyrus== and the ==frontal lobes==. Deeper in the brain lie the other members. These are the ==hypothalamus==, with its ==lateral and medial nuclei==, the ==amygdala==, the [[Basal Ganglia Structure and Role#The nuclei|striatum]] (caudate and putamen), the ==nucleus accumbens== and the ==hippocampus==. An early description of this loop of structures is called the ==Papez circuit==. The same structures also give pain its emotional side, the [[Ascending Pain Pathways#2. The motivational and affective dimension of pain|unpleasantness of pain]].
 
-![[EM_slide04_limbic_structures.png]]
+![[EM_slide04_limbic_structures.png|491]]
 
 The limbic structures form a ring on the inner side of the hemisphere. Find the cingulate gyrus arching over the top. Below it lie the hypothalamus, the amygdala and the hippocampus.
 

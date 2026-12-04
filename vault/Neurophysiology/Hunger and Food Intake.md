@@ -52,7 +52,7 @@ Leptin works on both groups at once. It ==stimulates the POMC/CART neurons==, so
 
 The arcuate nucleus is also where the gut signals meet leptin. ==Ghrelin stimulates the NPY/AgRP neurons==, while ==peptide YY, GLP-1, CCK, insulin and leptin act against them==. So the short term and the long term signals of food intake all end up on the same two groups of neurons.
 
-![[HY_slide20_arcuate_nucleus.png]]
+![[HY_slide20_arcuate_nucleus.png|642]]
 
 Start with the two round cells inside the arcuate nucleus. The NPY/AgRP neuron is labelled increase appetite and the POMC neuron is labelled decrease appetite. Below them sit the sources: the stomach with ghrelin, the gut with PYY, GLP-1 and CCK, adipose tissue with leptin, and the pancreas with insulin and amylin, a second pancreatic hormone. Follow the plus and minus signs from each source to see that only ghrelin carries a plus to the neuron that increases appetite.
 

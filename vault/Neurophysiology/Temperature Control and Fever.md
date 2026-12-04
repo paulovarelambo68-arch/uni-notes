@@ -5,7 +5,7 @@
 
 Body temperature has a target value, and it varies around that value in predictable ways. Temperature is the result of a balance, ==heat production minus heat loss==. The hypothalamus holds this balance at a target value called the **set point**, which is ==37 °C==. When temperature drifts away from the set point, the hypothalamus changes heat production or heat loss to bring it back.
 
-Even in health, body temperature is not perfectly constant. It follows a ==circadian rhythm==, a swing over each day, of ==0.5 to 0.7 °C==. It also depends on where it is measured. From highest to lowest, the order is ==rectal, head, trunk, hand and feet==. This order reflects the difference between the warm [[Thermoregulation#1. Core, shell and the safe range|core and the cooler shell]] of the body.
+Even in health, body temperature is not perfectly constant. It follows a ==circadian rhythm==, a swing over each day, of ==0.5 to 0.7 °C==. It also depends on where it is measured. ==Rectal temperature is the highest==. It is followed by the head, the trunk and the hand, and ==the feet are the coolest site of all==. This order reflects the difference between the warm [[Thermoregulation#1. Core, shell and the safe range|core and the cooler shell]] of the body.
 
 Exercise can raise body temperature ==up to 40 °C==. Allowing for all these variations, the ==normal range is 35.6 to 37.8 °C==.
 
@@ -33,10 +33,10 @@ To correct temperature, the hypothalamus uses two centres with opposite jobs, ac
 
 The first centre is the [[Hypothalamus Functions and Nuclei#The nuclei to know|preoptic area]], which lies in the ==anterior hypothalamus==, at the front. The second is the ==posterior hypothalamus==, at the back. The table sets them side by side.
 
-| Centre | Activated by | Promotes | Responses | Lesion |
-|---|---|---|---|---|
-| Preoptic area, anterior hypothalamus | Increased heat production | Heat loss | Vasodilatation, sweating, increased respiration, anorexia, apathy | Chronic hyperthermia |
-| Posterior hypothalamus | Increased heat loss | Heat generation | Shivering, hunger, increased voluntary activity, vasoconstriction, goose bumps, curling up | No effect at room temperature, cannot conserve heat in the cold |
+| Centre                               | Activated by              | Promotes        | Responses                                                                                  | Lesion                                                          |
+| ------------------------------------ | ------------------------- | --------------- | ------------------------------------------------------------------------------------------ | --------------------------------------------------------------- |
+| Preoptic area, anterior hypothalamus | Increased heat production | Heat loss       | Vasodilatation, sweating, increased respiration, anorexia, apathy                          | Chronic hyperthermia                                            |
+| Posterior hypothalamus               | Increased heat loss       | Heat generation | Shivering, hunger, increased voluntary activity, vasoconstriction, goose bumps, curling up | No effect at room temperature, cannot conserve heat in the cold |
 
 The preoptic area is ==activated by increased heat production==, and it ==promotes heat loss==. It widens the blood vessels of the skin, which is vasodilatation, and it starts sweating and speeds up breathing. It also causes anorexia, a loss of appetite, and apathy, a lack of drive to move. A ==lesion of the preoptic area causes chronic hyperthermia==, a lasting high temperature, because heat can no longer be lost.
 
@@ -50,13 +50,13 @@ Each centre switches off again once temperature is back in the normal range of 3
 
 ### Fever
 
-Fever uses the same thermostat, but with the set point moved up, and it arises through one chain of steps. Pyrogens or toxins cause the release of [[Cytokines#2. Pro-inflammatory and anti-inflammatory cytokines|cytokines]], which are signalling proteins of the immune system. The cytokines act on the OVLT, the OVLT signals to the preoptic area, and prostaglandins released there raise the set point.
+Fever uses the same thermostat, but with the set point moved up, and it arises through one chain of steps that starts in the blood and ends in the preoptic area.
 
-The chain starts with ==pyrogens or toxins==, substances that cause fever, for example from bacteria or viruses. They make immune cells release cytokines. The cytokines to know are ==IL-1 beta, IL-6, interferon beta, interferon gamma and TNF alpha==.
+The chain starts with ==pyrogens or toxins==, substances that cause fever, for example from bacteria or viruses. They make immune cells release [[Cytokines#2. Pro-inflammatory and anti-inflammatory cytokines|cytokines]], which are signalling proteins of the immune system. The cytokines to know are ==IL-1 beta, IL-6, interferon beta, interferon gamma and TNF alpha==.
 
-These cytokines act on receptors in the ==OVLT==, the **organum vasculosum of the lamina terminalis**. The OVLT is a small region beside the hypothalamus where the [[Macroglial Function#2. Blood brain barrier|blood brain barrier]] is open. Elsewhere this barrier keeps most substances in the blood away from neurons. In the OVLT it does not, so cytokines carried in the blood can reach neurons there. The OVLT then ==signals to the preoptic area==.
+These cytokines act on receptors in the ==OVLT==, the **organum vasculosum of the lamina terminalis**, a small region beside the hypothalamus. Cytokines can reach these receptors because the [[Macroglial Function#2. Blood brain barrier|blood brain barrier]], which elsewhere keeps most substances in the blood away from neurons, is open in the OVLT. The OVLT then ==signals to the preoptic area==.
 
-In the preoptic area, this signal causes a ==local release of prostaglandins==, which are signalling molecules. The prostaglandins ==alter the set point, raising it==. Normal body temperature now lies below the new set point, so the hypothalamus reads it as too cold. It therefore switches on the ==heat production mechanisms==, the same responses the body uses against cold. Temperature rises to the new set point, and the result is ==fever==.
+In the preoptic area, this signal causes a ==local release of prostaglandins==, which are small signalling molecules. The prostaglandins ==alter the set point, raising it==. Normal body temperature now lies below the new set point, so the hypothalamus reads it as too cold. It therefore switches on the ==heat production mechanisms==, the same responses the body uses against cold. Temperature rises to the new set point, and the result is ==fever==.
 
 Fever must not be confused with hyperthermia. In ==fever, the set point is raised==, and the body defends the higher value. In ==hyperthermia, the set point is unchanged==, but heat loss fails, as after a lesion of the preoptic area.
 
