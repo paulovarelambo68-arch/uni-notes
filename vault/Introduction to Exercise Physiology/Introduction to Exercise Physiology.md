@@ -2,8 +2,8 @@
 ## Tier 1 Questions
 
 - [[K1 E–C coupling and fibre types]]
-- [[K2 Cross-bridge cycle and quadriceps force]]
-- [[K3 Six definitions]]
+- [[K2 Cross-bridge cycle and quadriceps force]] 
+- [[K3 Six definitions of muscle function  parameters]]
 - [[M1 EMG and neuromuscular adaptation]]
 - [[M2 Walking versus running gait]]
 - [[M3 Signalling after endurance and resistance exercise]]
@@ -26,7 +26,7 @@
 - [[T2-07 Neuromuscular junction and clinical relevance]]
 - [[T2-08 Newton's laws, torque and levers]]
 - [[T2-09 Energy systems, oxygen deficit and EPOC]]
-- [[T2-10 The squat as worked example]]
+- [[T2-10 The squat as worked example]] 
 
 ---
 
