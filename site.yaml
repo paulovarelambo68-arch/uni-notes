@@ -24,6 +24,9 @@ subjects:
     # Fix typos in index headings.
     headings:
       "Neurotransmiters": "Neurotransmitters"
+  Introduction to Exercise Physiology:
+    # Each note opens with its exam question as a quote: show it as "Question", not "Definition".
+    openingQuote: Question
   Integrated Physiological Responses to Exercise:
     # Only these index sections go on the site for now (sync-notes.sh copies only their notes).
     # Add a section when it's ready, or delete `publish:` and its entries to publish the whole

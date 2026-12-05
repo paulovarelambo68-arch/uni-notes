@@ -181,7 +181,9 @@ Commands: `npm run content`, `npm run site`, `npm run serve` (port 8080).
   with `fetch-depth: 0` for this).
 - **Callout heuristics** in `addCallouts()`: the note's first block being a quote → Definition;
   a quote right after a heading containing "summary" → Summary; a quote starting with a bold
-  `Label:` → tip titled Label. Existing `> [!…]` callouts are left alone. Practice tests
+  `Label:` → tip titled Label. Existing `> [!…]` callouts are left alone. A subject's
+  `openingQuote` in `site.yaml` renames the first: Introduction to Exercise Physiology sets
+  `Question`, as each of its notes opens with the exam question as a quote (a question callout). Practice tests
   (`type: test`) skip all of this: their quotes are the questions' explanations. Instead
   `dropTestIntro()` leaves out a test's introduction (the plain paragraphs before its first
   heading; the author found them useless on the page), while Obsidian keeps it. An introduction

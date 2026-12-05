@@ -10,7 +10,7 @@
 // Presentation tweaks (all build-time):
 //   - page titles from site.yaml renames, links keep their original wording
 //   - headings start at h2 and lose redundant **bold**
-//   - opening blockquote -> "Definition" callout, blockquote under "Summary" -> summary callout,
+//   - opening blockquote -> "Definition" callout (or the subject's `openingQuote`), blockquote under "Summary" -> summary callout,
 //     blockquotes starting with a bold label ("**Memory hook:**") -> tip callout
 //   - ==highlights== containing **bold**, links or math render that markup instead of showing it
 //   - image-placeholder embeds that point nowhere are dropped
@@ -239,6 +239,7 @@ function buildSubject(subject) {
   const cfg = subjectConfig(siteConfig, subject)
   const renames = cfg.rename ?? {}
   const headingFixes = cfg.headings ?? {}
+  const openingQuote = cfg.openingQuote ?? "Definition"
   const { files, publish } = onSite.get(subject)
   const warnings = []
 
@@ -357,7 +358,7 @@ function buildSubject(subject) {
     const { frontmatter, content } = splitFrontmatter(body)
     let text = rewrite(content)
     text = normalizeHeadings(text)
-    text = isTest(frontmatter) ? dropTestIntro(text) : addCallouts(text)
+    text = isTest(frontmatter) ? dropTestIntro(text) : addCallouts(text, openingQuote)
     text = expandHighlights(text)
     if (!text.replace(/!\[\[[^\]]*\]\]/g, "").trim() && !/!\[\[/.test(text)) {
       text = "*This note is still empty.*\n"
@@ -635,7 +636,9 @@ function dropTestIntro(md) {
   return plain ? md.slice(first) : md
 }
 
-function addCallouts(md) {
+// `opening` titles the callout made from a note's opening quote: "Definition" by default, or the
+// subject's `openingQuote` in site.yaml ("Question" makes a question callout).
+function addCallouts(md, opening = "Definition") {
   const lines = md.split("\n")
   const out = []
   let lastContent = null // last non-empty line before the current block
@@ -653,7 +656,8 @@ function addCallouts(md) {
     if (/^\[!/.test(first)) {
       out.push(...block) // already a callout
     } else if (lastContent === null) {
-      out.push("> [!abstract] Definition", ...block)
+      const type = /^question$/i.test(opening) ? "question" : "abstract"
+      out.push(`> [!${type}] ${opening}`, ...block)
     } else if (/^#{1,6}\s+.*summary/i.test(lastContent)) {
       out.push("> [!summary]", ...block)
     } else {
