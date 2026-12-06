@@ -6,15 +6,18 @@ This answer covers the three systems that remake ATP and the oxygen deficit at e
 
 ATP (adenosine triphosphate) is the immediate energy source for contraction, but its stores last only seconds. Three systems remake it, overlapping in time.
 
-|          | PCr system     | Anaerobic glycolysis | Oxidative phosphorylation |
-| -------- | -------------- | -------------------- | ------------------------- |
-| Fuel     | PCr            | Glucose, glycogen    | Glucose, fatty acids      |
-| Oxygen   | Not needed     | Not needed           | Needed                    |
-| Products | ATP + creatine | Lactate, 2 ATP       | CO2, water, 32 ATP        |
-| Peak     | Seconds        | Seconds to minutes   | Minutes to hours          |
+|          | PCr system     | Anaerobic glycolysis | Aerobic metabolism                  |
+| -------- | -------------- | -------------------- | ----------------------------------- |
+| Fuel     | PCr            | Glucose, glycogen    | Glucose, fatty acids                |
+| Oxygen   | Not needed     | Not needed           | Needed                              |
+| Products | ATP + creatine | Lactate, 2 ATP       | CO2, water, 32 ATP (2 + 30)         |
+| Peak     | Seconds        | Seconds to minutes   | Minutes to hours                    |
 
 - PCr + ADP → ATP + creatine, via creatine kinase (CK)
-- Aerobic route runs in mitochondria: TCA cycle, then electron transport chain (ETC)
+- **Glycolysis** is the first step of both glucose routes: glucose → pyruvate, 2 ATP
+  - Anaerobic: pyruvate → lactate (lactic acid), so only 2 ATP
+  - Aerobic: pyruvate → acetyl CoA, into the mitochondria for the TCA cycle and electron transport chain (ETC): 30 more ATP
+- Fatty acids skip glycolysis and enter as acetyl CoA
 - **Chemiosmotic hypothesis**: ETC pumps H+; H+ flowing back through ATP synthase makes ATP
 - NADH gives 2.5 ATP, FADH2 1.5 ATP; O2 accepts H+, forming water
 - Efficiency: 32 × 7.3 / 686 kcal per glucose = 34%
@@ -52,4 +55,4 @@ The **respiratory exchange ratio** (RER), CO2 produced divided by O2 consumed, s
 
 ## Conclusion
 
-PCr, glycolysis and aerobic metabolism supply ATP in sequence; the aerobic lag causes the oxygen deficit, EPOC follows, and intensity and duration set fuel use.
+PCr, anaerobic glycolysis and aerobic metabolism (glycolysis, then TCA and ETC) supply ATP in sequence; the aerobic lag causes the oxygen deficit, EPOC follows, and intensity and duration set fuel use.
