@@ -1,85 +1,62 @@
 > Define each of the parameters below and give an example of their use in action. Draw diagram/graph/s where appropriate to support your answer. a) Agonist and antagonist muscles b) First-, second- and third-class levers c) Alpha and gamma motor neurons d) Active and passive tension e) Troponin and tropomyosin
 
-**Muscle function parameters** describe how force is generated, regulated and transmitted to bone. Five sets are defined below, from whole joints to thin-filament proteins, each with an example in action.
+This answer defines five pairs of terms, from paired muscles and bony levers down to motor neurons, sarcomere tension and thin-filament proteins. Each pair comes with an example from the slides.
 
 ## a) Agonist and antagonist muscles
 
-Muscles pull on bones through **tendons**, and most are arranged in opposing pairs across a joint. The **agonist**, or prime mover, is the main muscle producing a given movement. The **antagonist** opposes that movement and relaxes to allow it, while **synergists** assist the agonist. A **flexor** decreases the angle between two bones, and an **extensor** increases it. In a biceps curl, biceps brachii is the agonist flexing the elbow, and triceps brachii is the relaxed antagonist. In a push-up the roles swap, with triceps extending the elbow. In the knee-jerk reflex, the quadriceps contract while the hamstrings are inhibited. This is termed **reciprocal inhibition** [not in slides].
+Muscles pull on bones through **tendons**, and most work in opposing pairs across a joint. The **agonist** (prime mover) is the main muscle for a movement, and the **antagonist** works against it.
 
-- Muscles pull on tendons; most are arranged in opposing pairs across joints
-- Agonist (prime mover): main muscle for a movement
-- Antagonist: opposes the movement, relaxes to allow it
-- Synergist: assists the agonist
-- Flexor decreases the joint angle; extensor increases it
-- Biceps curl: biceps is the agonist, triceps the antagonist
-  - Push-up: roles swap
-- Knee jerk: quadriceps contract, hamstrings inhibited (reciprocal inhibition [not in slides])
+- Muscles act in groups: agonist, antagonist and synergist
+- **Flexor**: decreases the angle between two bones
+- **Extensor**: increases the angle between two bones
+- Elbow flexion: biceps is the agonist, triceps the relaxed antagonist
+- Knee jerk: stretched extensor contracts; the flexor's motor neuron is inhibited
 
 ## b) First-, second- and third-class levers
 
-In the body, bones act as **levers**, rigid bars that rotate about a joint, the **fulcrum** or pivot. Muscle contraction supplies the **effort**, and the limb plus any held object is the **load**, or resistance. A lever's class depends on which of these three sits in the middle. A seesaw pivots in the centre, so it is a first-class lever. Levers trade force against speed and range of motion. Most body levers are third class, so muscles exert more force than the load but move it quickly. In a biceps curl, the elbow is the fulcrum and the dumbbell is the load.
+Bones act as **levers** and joints as **fulcrums** (pivots). Muscle contraction is the **effort**, the weight moved is the **load**, and the class depends on which sits in the middle.
 
-|                  | First class                            | Second class                                       | Third class                           |
-| ---------------- | -------------------------------------- | -------------------------------------------------- | ------------------------------------- |
-| Middle element   | Fulcrum                                | Load                                               | Effort                                |
-| Body example     | Neck muscles tilting the head on the spine | Calf muscles raising the body onto the toes (fulcrum at ball of foot) | Biceps flexing the elbow to lift a load |
-| Everyday example | Scissors                               | Wheelbarrow                                        | Tweezers                              |
-| Trade-off        | Depends on arm lengths [not in slides] | Most force                                         | Speed and range of motion, less force |
-| In the body      | Few                                    | Uncommon                                           | Most common                           |
+|           | First class        | Second class          | Third class                   |
+| --------- | ------------------ | --------------------- | ----------------------------- |
+| Middle    | Fulcrum            | Load                  | Effort                        |
+| Body      | Neck tilts head    | Calf lifts body onto toes | Biceps flexes elbow       |
+| Everyday  | Scissors           | Wheelbarrow           | Tweezers                      |
+| Use       | Few in body        | Most force; uncommon  | Speed and range, less force; most common |
+
+- Biceps curl: elbow is the fulcrum, forearm plus weight is the load
 
 ## c) Alpha and gamma motor neurons
 
-Both are **lower motor neurons**, which run from the spinal cord to muscle. **Alpha motor neurons** supply **extrafusal fibres**, the ordinary force-producing fibres. One alpha motor neuron plus all its fibres forms a **motor unit**, and eye-muscle units have about 20 fibres. **Gamma motor neurons** supply **intrafusal fibres**, the thin nuclear bag and nuclear chain fibres inside the **muscle spindle**, a stretch sensor. The two fire together, which is termed **alpha-gamma coactivation**. Gamma activity adds little force but keeps the spindle taut. Without it, the spindle slackens as the muscle shortens, and its type Ia sensory fibre falls silent. During a biceps curl, coactivation keeps the spindle reporting muscle length throughout the lift.
+Both are **lower motor neurons**: alpha neurons make muscle contract, while gamma neurons keep the **muscle spindle** (a length sensor) taut. Gamma adds little force but stops the spindle's type Ia sensor falling silent as muscle shortens.
 
-- Both are lower motor neurons, running from spinal cord to muscle
-- Alpha: supply extrafusal (force-producing) fibres
-  - Motor unit: one alpha neuron plus its fibres (~20 in eye muscles)
-- Gamma: supply intrafusal fibres (nuclear bag, nuclear chain) inside the muscle spindle
-- Alpha-gamma coactivation: both fire together
-- Gamma adds little force but keeps the spindle taut
-  - Without gamma: spindle slackens, type Ia afferent falls silent
-- Biceps curl: spindle keeps reporting length as the muscle shortens
+- Alpha: supply **extrafusal fibres**, the force-producing fibres
+- **Motor unit**: one alpha neuron plus its fibres (~20 in eye muscles)
+- Gamma: supply **intrafusal fibres** (nuclear bag, nuclear chain) inside the spindle
+- **Coactivation**: both fire together as the muscle contracts
+- Example: load in the hand stretches spindles; alpha neurons contract muscle, restoring arm position
 
 ## d) Active and passive tension
 
-**Active tension** is the force generated by **cross-bridge cycling**, in which myosin heads repeatedly pull on actin during stimulation. It varies with the length of the **sarcomere**, the contractile unit, giving the **length-tension relationship**. It peaks at the **optimal length (L0)**, about 2.0–2.25 µm, where actin and myosin overlap best. It falls to zero when the sarcomere is overstretched (about 3.65 µm) or overshortened (about 1.27 µm). **Passive tension** is the resistance of relaxed muscle to stretch, mainly from **titin**, the largest known protein. Titin acts like a rubber band spanning the Z disc to the sarcomere centre. Total tension is active plus passive tension. A hamstring stretch shows passive tension, and a mid-range biceps hold, near L0, shows peak active tension.
+**Active tension** is force from cross-bridges, myosin heads pulling on actin during stimulation. **Passive tension** is relaxed muscle resisting stretch, mainly from **titin**, the largest known protein, a spring from Z disc to sarcomere centre.
 
-- Active tension: cross-bridge cycling during stimulation
-- Length-tension relationship: active force varies with sarcomere length
-  - Peak at L0, ~2.0–2.25 µm (best overlap)
-  - Zero when overstretched (~3.65 µm) or overshortened (~1.27 µm)
-- Passive tension: relaxed muscle resisting stretch
-  - Titin, the largest known protein, spans Z disc to sarcomere centre
-- Total tension = active + passive
-- Hamstring stretch shows passive tension; mid-range biceps hold shows peak active tension
+- Active tension varies with **sarcomere** (contractile unit) length: the length-tension relationship
+- Peak at **optimal length (L0)**, ~1.95–2.25 µm, best actin-myosin overlap
+- Near zero when overstretched (~3.65 µm) or overshortened (~1.27 µm)
+- Example: stretch a fibre to set lengths, stimulate at each, measure force
+- Total tension = active + passive; passive rises as titin is stretched
 
 ![[T2-03_slide25_length_tension_curve.png]]
 
 ## e) Troponin and tropomyosin
 
-Both are **regulatory proteins** on the actin-based **thin filament**. **Tropomyosin** is a long strand lying along actin that covers its myosin-binding sites at rest. **Troponin** is a protein complex, bound to actin and tropomyosin, that binds calcium (Ca2+) reversibly. When Ca2+ binds, troponin changes shape and pulls tropomyosin aside. This exposes the binding sites, so myosin heads can attach. Picture tropomyosin as a cover over a row of keyholes, with troponin as its Ca2+-operated handle. At a sprint start, motor neuron firing releases Ca2+ from the **sarcoplasmic reticulum (SR)**, the fibre's Ca2+ store, which triggers contraction. When firing stops, Ca2+ returns to the SR and tropomyosin covers the sites again.
+Both are **regulatory proteins** on the actin **thin filament** that stop myosin binding at rest. Ca2+ is the switch that lets contraction start.
 
-- Regulatory proteins of the actin thin filament
-- Tropomyosin: strand covering myosin-binding sites at rest
-- Troponin: complex on actin and tropomyosin; binds Ca2+ reversibly
-  - Ca2+ bound: shape change pulls tropomyosin aside
-  - Sites exposed; myosin heads attach, forming cross-bridges
-- Analogy: tropomyosin is the cover over the keyholes; troponin is the Ca2+-operated handle
-- Sprint start: SR releases Ca2+, contraction begins
-- Firing stops: Ca2+ returns to SR, sites re-covered, muscle relaxes
+1. At rest, **tropomyosin** covers the myosin-binding sites on actin
+2. **Troponin**, in a complex with actin and tropomyosin, binds Ca2+ reversibly
+3. Ca2+ binding changes troponin's shape, pulling tropomyosin away
+4. Myosin heads bind actin; cycling continues while Ca2+ stays high and ATP is available
+5. Relaxation: Ca2+ is taken back up, so relaxation is slower than contraction
 
 ## Conclusion
 
-Together these terms trace force from regulatory proteins and sarcomeres, through neural control, to paired muscles and bony levers that produce movement.
-
-> [!info] Connections
-> - **Muscle protein classes** (links to K1, K2): proteins fall into three groups.
->     - Contractile: myosin, actin.
->     - Regulatory: troponin, tropomyosin.
->     - Structural: titin, nebulin, myomesin, dystrophin. Loss of dystrophin causes Duchenne muscular dystrophy [not in slides].
-> - **Origin and insertion** (links to T2-08): the origin attaches to the stationary bone and the insertion to the moveable bone. For example, biceps inserts on the radius and triceps on the ulna.
-> - **Stretch reflex and Golgi tendon organ** (links to T2-06): the knee jerk is monosynaptic, with the type Ia afferent exciting the alpha motor neuron. The Golgi tendon organ reflex is disynaptic: an interneuron inhibits the alpha motor neuron, reducing tendon tension. Plyometric training practises disinhibition of this reflex.
-> - **Lecture terminology and load-velocity** (links to T2-02): the slides call passive tension the "pre-load" and active tension the "after-load". Maximum isometric tension occurs at zero shortening velocity. In vivo, sarcomeres work within a physiological range around L0.
-> - **Elastic elements**: in an isometric contraction, as in postural muscles, sarcomeres shorten but series elastic elements stretch. Whole-muscle length therefore stays the same.
-> - **Ca2+ and relaxation** (links to K1): the relaxation phase of a twitch is longer than the contraction phase because Ca2+ must be resequestered. Cycling continues only while adenosine triphosphate (ATP) is available and Ca2+ is high. Without ATP, myosin stays locked on actin, causing rigor mortis.
-> - **Exercise-associated cramps** (links to T2-06): rigorous exercise may increase muscle spindle excitation and reduce Golgi tendon organ inhibition, causing hyperactive motor neurons. Passive stretching often relieves the cramp.
+Force starts with Ca2+ freeing actin, depends on sarcomere length and neural drive, and reaches bone through paired muscles and levers.
