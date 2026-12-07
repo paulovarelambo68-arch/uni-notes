@@ -597,8 +597,11 @@ function rewriteLinks(md, ctx) {
     }
     const newTarget = outName.get(key)
     if (newTarget === target.trim()) return whole
-    // Keep the original wording in the sentence; only the destination changes.
-    return `${bang}[[${newTarget}${anchor}${sep}${alias ?? label(key, target.trim())}]]`
+    // Keep the original wording in the sentence; only the destination changes. Without an
+    // alias Quartz shows "Note > Heading", so a written [[Note#Heading]] keeps its heading.
+    const heading = bang ? "" : anchor.slice(1).trim()
+    const shown = label(key, target.trim()) + (heading ? ` > ${heading}` : "")
+    return `${bang}[[${newTarget}${anchor}${sep}${alias ?? shown}]]`
   })
 }
 

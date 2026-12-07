@@ -164,7 +164,10 @@ Commands: `npm run content`, `npm run site`, `npm run serve` (port 8080).
   Thermoregulation and EEG and the Stages of Sleep; EEG's old address now shows the folder list.
 - **Link rewriting.** Notes are placed into folders and some are renamed, so the build rewrites
   every `[[wikilink]]` to the output name, keeping the written text as the alias. In tables,
-  Obsidian escapes the alias pipe as `\|`, and the rewrite keeps that. Links resolve with
+  Obsidian escapes the alias pipe as `\|`, and the rewrite keeps that.
+  A heading link without an alias gets
+  `Note > Heading` as its alias, the text Quartz shows for such links, or a renamed note's
+  heading links would show only the note's name. Links resolve with
   Quartz's `shortest` strategy, so basenames must stay unique within the site.
 - **Quote and dash slips in links.** Note names here use curly `’` and en dashes, but links are
   sometimes typed with `'` or `-` (`[[Pressure–Volume Loop, Starling's Law and Contractility]]`
@@ -431,6 +434,16 @@ longest in 100 of 320 questions; 62 still have a visibly longer wrong option. St
 and `render()` writes `.generated/tests/<Subject>/MCQs – <Section>.md`, which was copied into the
 Obsidian folder. One hand edit, in its `trim-checked.json`: Vision MCQ 2 Q10 (V4) had the only
 four-item right option.
+
+The `# Mock Exam` section, at the end of the Neurophysiology index, holds `Neurophysiology Mock
+Exam` (2026-12-07, `mode: exam`): the 45 questions of the SI209 repeat paper of 2014/15 (the
+sample above) in its order and wording, spelling slips fixed, then five more on topics it misses
+(hunger, exercise and BDNF, depression, the corticospinal tract, Alzheimer disease), 50 in all,
+the length the author expects the exam to be. The paper has no key, so the answers were worked
+out from this year's slides, and the explanations say where a statement comes from the 2014/15
+course rather than the slides (septal rage, the 21 to 41 °C tolerance, the infant comparison,
+outer hair cells focusing on part of a sound). Q34 prints "la nociceptors": read as Ia, which
+makes it the incorrect statement. Q5 is (a), the N1 slowing to 4 to 6 Hz, not "None".
 
 - **Options appear in the order written**; nothing shuffles them, so spread the right answers
   over the letters when writing a test. The cardiovascular `MCQ 1`–`3` arrived with the right
