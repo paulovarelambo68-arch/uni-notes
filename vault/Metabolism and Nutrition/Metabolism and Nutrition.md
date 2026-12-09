@@ -34,4 +34,13 @@
 ## Thermoregulation
 
 - [[Thermoregulation]]
-- [[Exercise in Heat and Cold]] 
+- [[Exercise in Heat and Cold]]
+---
+## Exam Prep
+
+- [[McArdle Disease – Exam Summary]]
+- [[Nutrition for Health Across the Lifespan – Exam Summary]]
+- [[Nutrition for Athletes – Exam Summary]]
+- [[Sample Q2 Rachel's Marathon Nutrition Plan]]
+- [[Sample Q3 Robert's Resistance Training Diet]]
+- [[Energy Systems – Quick Summary]]
