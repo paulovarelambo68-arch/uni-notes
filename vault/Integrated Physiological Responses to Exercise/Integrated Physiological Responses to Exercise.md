@@ -134,3 +134,46 @@
 - [[Final MCQ Test 2 – All Sections]]
 ---
 
+## Tier 1 Questions
+
+- [[N1 Acute responses of trained and untrained people]]
+- [[N2 Mechanisms behind trained and untrained responses]]
+- [[N3 High-intensity exercise in trained and untrained people]]
+- [[H9 Mechanisms of exercise-induced immune changes]]
+- [[H10 J-shaped curve and open window hypothesis]]
+- [[H8 Acute and chronic exercise at moderate and high intensity]]
+- [[H4 IL-6 in moderate and high-intensity exercise]]
+- [[H5 Moderate versus intense exercise and the immune system]]
+- [[H6 Acute exercise with leukocyte migration and cytokines]]
+- [[H7 Exercise and immunity through the J-curve and open window]]
+- [[D2 Humoral control of breathing in exercise]]
+- [[D4 A physiological buffer in exercise]]
+- [[D1 Lung structure and gas exchange]] 
+---
+## Tier 2 Questions
+
+- [[D3 The Valsalva manoeuvre]]
+- [[D5 Alveolar macrophages versus circulating macrophages]]
+- [[W4 Vascular resistance with Ohm and Poiseuille]]
+- [[H3 Acute inflammation]]
+- [[W1 Cardiac axis and axis deviation]]
+- [[H1 Innate and adaptive immune defence]]
+- [[H2 Immune cells and tissues and the coordinated response]]
+---
+## Connecting Concepts
+
+- [[CC01 VO2max and the Fick equation]]
+- [[CC02 Training adaptations, time course and detraining]]
+- [[CC03 Stroke volume, preload, afterload and contractility]]
+- [[CC04 Neural control of breathing and the three phases]]
+- [[CC05 Oxygen and carbon dioxide transport]]
+- [[CC06 Does the lung limit exercise]]
+- [[CC07 Cytokines and myokines]]
+- [[CC08 Chronic inflammation, CRP and exercise]]
+- [[CC09 Blood pressure, MAP and the baroreflex]]
+- [[CC10 The cardiac cycle]]
+- [[CC11 Reading an ECG]]
+- [[CC12 Heart rate, pacemaker cells and autonomic control]]
+- [[CC13 Altitude]]
+- [[CC14 Airway defences]]
+---

@@ -92,6 +92,9 @@ subjects:
       - Pulmonary Tests
       - Physiological Response to Exercise
       - Final MCQ Tests
+      - Tier 1 Questions
+      - Tier 2 Questions
+      - Connecting Concepts
   Metabolism and Nutrition:
     # Every section is listed, so the author's class notes linked above the first heading stay
     # off the site (with no publish list the whole index would go on).
