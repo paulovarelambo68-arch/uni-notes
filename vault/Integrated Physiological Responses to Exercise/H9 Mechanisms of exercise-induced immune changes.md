@@ -4,38 +4,41 @@
 
 ## A. Three messengers
 
-Exercise signals to the immune system through three main pathways. First, the **sympathetic nervous system**, which drives the fight or flight response, stimulates the adrenal medulla to release the **[[Mechanisms of Exercise-Induced Immune Changes#1. Three messengers|catecholamines]]**, adrenaline and noradrenaline. Immune cells carry **adrenergic receptors**, so they respond directly to these hormones. Second, the **[[Hypothalamus in Emotion and Stress#Two arms of the stress response|hypothalamic-pituitary-adrenal (HPA) axis]]** increases **cortisol** release from the adrenal cortex, and immune cells carry **glucocorticoid receptors** for cortisol. Cortisol depresses immunity during chronic exposure, when sustained catecholamines and cortisol lower **[[Complement and Natural Killer Cells#4. Natural killer cells|natural killer (NK) cell]]** activity and weaken early antiviral defence. Third, **[[Cytokines#1. What a cytokine is|cytokines]]**, small proteins that orchestrate immune responses, are released from immune cells during inflammation and from skeletal muscle during activity. Contracting skeletal muscle releases large amounts of **interleukin-6 (IL-6)** as a **[[IL-6 in Exercise#1. Two sources, two faces|myokine]]** (a muscle-derived cytokine) with acute metabolic and anti-inflammatory effects (see [[H4 IL-6 in moderate and high-intensity exercise]]).
+Exercise signals to the immune system through three main messengers. First, the **sympathetic nervous system** stimulates the adrenal medulla to release the **[[Mechanisms of Exercise-Induced Immune Changes#1. Three messengers|catecholamines]]**, adrenaline and noradrenaline, which bind **adrenergic receptors** on immune cells. Second, the **[[Hypothalamus in Emotion and Stress#Two arms of the stress response|hypothalamic-pituitary-adrenal (HPA) axis]]** increases **cortisol** release from the adrenal cortex, acting on immune cell **glucocorticoid receptors**. Third, **[[Cytokines#1. What a cytokine is|cytokines]]**, small proteins that orchestrate immune responses, are released by immune cells in inflammation and by contracting skeletal muscle as **[[IL-6 in Exercise#1. Two sources, two faces|myokines]]**, chiefly **interleukin-6 (IL-6)** (see [[H4 IL-6 in moderate and high-intensity exercise]]).
 
-1. The sympathetic nervous system stimulates the adrenal medulla to release catecholamines: adrenaline and noradrenaline.
-2. Immune cells carry adrenergic receptors, so they respond directly to adrenaline and noradrenaline.
-3. The hypothalamic-pituitary-adrenal (HPA) axis increases cortisol release from the adrenal cortex during exercise.
-4. Immune cells carry glucocorticoid receptors to respond to cortisol.
-5. Chronic catecholamine and cortisol exposure depresses immunity by lowering NK cell activity and early antiviral defence.
-6. Cytokines are released from immune cells during inflammation and from skeletal muscle during activity.
-7. Contracting skeletal muscle releases interleukin-6 (IL-6) as a myokine with acute metabolic and anti-inflammatory effects.
+Their effects depend on whether exposure is acute or chronic. Acutely in a moderate bout, these signals are beneficial: catecholamines mobilise immune cells, brief cortisol restrains excessive inflammation, and muscle IL-6 produces metabolic and anti-inflammatory effects. Chronically, during repeated intense training without recovery, they turn harmful. Sustained cortisol binding to glucocorticoid receptors suppresses immune cell activation and cytokine production, while chronic catecholamine and cortisol exposure desensitises signalling and lowers **[[Complement and Natural Killer Cells#4. Natural killer cells|natural killer (NK) cell]]** killing of virus-infected cells via **perforin** and **granzyme**, weakening early antiviral defence. Meanwhile, chronically raised IL-6 shifts to [[IL-6 in Exercise#5. The IL-6 paradox|pro-inflammatory signalling]].
+
+1. The sympathetic nervous system releases adrenal catecholamines (adrenaline and noradrenaline), which bind immune cell adrenergic receptors.
+2. The HPA axis increases adrenal cortisol release, which acts on immune cell glucocorticoid receptors.
+3. Cytokines come from immune cells in inflammation and contracting skeletal muscle as myokines, chiefly IL-6.
+4. Acutely, catecholamines mobilise cells, brief cortisol limits inflammation, and muscle IL-6 acts metabolically and anti-inflammatorily.
+5. Chronically without recovery, sustained cortisol suppresses immune cell activation and cytokine production via glucocorticoid receptors. [not in slides]
+6. Chronic catecholamine and cortisol exposure desensitises signalling and lowers NK cell perforin and granzyme killing. [not in slides]
+7. Lower NK cell killing of virus-infected cells weakens early antiviral defence.
+8. Under chronic high-intensity stress, IL-6 shifts from anti-inflammatory to pro-inflammatory signalling.
 
 ## B. Leukocyte counts during and after exercise
 
 ![[Screenshot 2026-10-23 at 13.52.27.png]]
 
-Exercise alters the differentiation, trafficking and function of **leukocytes** (white blood cells). It produces a **[[Exercise and Infection Risk – J-Shaped Curve and Open Window#1. Why exercise immunology exists|transient leukocytosis]]**, a temporary rise in circulating white blood cells first observed in marathon runners. Once strenuous exercise ends, different white blood cells move in opposite directions. **Neutrophils**, innate phagocytic white blood cells, increase in concentration both during and after exercise. **Lymphocytes** (B and T cells) and NK cells also rise during exercise, but they fall to low levels below baseline after intense, long-duration exercise. This [[Mechanisms of Exercise-Induced Immune Changes#3. What the cell counts do during and after a hard bout|post-exercise decrease]] is most pronounced 2 to 6 hours afterwards, and circulating counts recover within 24 hours.
+Together, these hormonal and cytokine signals alter the differentiation, trafficking and function of **leukocytes** (white blood cells), producing a **[[Exercise and Infection Risk – J-Shaped Curve and Open Window#1. Why exercise immunology exists|transient leukocytosis]]**, a temporary rise in circulating white blood cells first observed in marathon runners. Once strenuous exercise ends, however, leukocyte types diverge. **Neutrophils**, innate phagocytic white blood cells, increase in blood concentration both during and after exercise. **Lymphocytes** (B and T cells) and NK cells also rise during the bout, then fall below baseline after intense, long-duration exercise. This [[Mechanisms of Exercise-Induced Immune Changes#3. What the cell counts do during and after a hard bout|post-exercise decrease]] is deepest 2 to 6 hours afterwards, recovering within 24 hours.
 
-1. Exercise alters leukocyte differentiation, trafficking and function, causing transient leukocytosis (first observed in marathon runners).
-2. Neutrophil concentration increases in blood both during and after strenuous exercise.
-3. Lymphocytes and NK cells rise during exercise, then fall below baseline after intense, long-duration exercise.
-4. The post-exercise decrease in lymphocytes and NK cells is most pronounced 2 to 6 hours afterwards.
-5. Circulating lymphocyte and NK cell counts return to baseline within 24 hours after exercise.
+1. Hormonal and cytokine signals alter leukocyte differentiation, trafficking and function, causing transient leukocytosis.
+2. Neutrophil blood concentration rises both during and after strenuous exercise.
+3. Lymphocytes (B and T cells) and NK cells rise during exercise, then fall below baseline afterwards.
+4. This post-exercise lymphocyte and NK cell drop occurs after intense, long-duration exercise, deepest at 2 to 6 hours.
+5. Circulating lymphocyte and NK cell counts return to baseline within 24 hours.
 
 ## C. Where the cells come from and go
 
-During exercise, raised cardiac output increases **shear stress** along vessel walls, causing **[[Mechanisms of Exercise-Induced Immune Changes#2. The big picture|demargination]]**, which washes leukocytes from vascular pools into the circulation. Immune cells are recruited into the blood from five main sites: the spleen, thymus, lymph nodes, bone marrow and lung. Circulating leukocytes leave the blood and enter tissues such as the lung mucosa, skin and gut by **transmigration** through vessel walls. **Cell adhesion molecules**, surface proteins on lymphocytes and on **endothelial cells** (the cells lining blood vessels), play a crucial role in lymphocyte trafficking. Lymphocytes express high numbers of **β2-adrenergic receptors**, and exercise upregulates these receptors. When catecholamines activate these receptors, lymphocytes express more cell adhesion molecules, which drives cell migration. Lymphocytes then cross the vessel wall into tissue in three steps: **rolling**, **adhesion** and **[[Mechanisms of Exercise-Induced Immune Changes#4. Where the cells come from and how they cross the wall|diapedesis]]** (squeezing between endothelial cells).
+These rapid shifts in blood counts happen because exercise moves cells quickly into and out of the bloodstream. First, raised cardiac output increases **shear stress** (blood drag along vessel walls), causing **[[Mechanisms of Exercise-Induced Immune Changes#2. The big picture|demargination]]**, which washes parked leukocytes into circulation from five main sites: the spleen, thymus, lymph nodes, bone marrow and lung. Next, cells exit the blood into tissues such as the lung mucosa, skin and gut by **transmigration** across vessel walls, contributing to the post-exercise drop in blood counts. This exit relies on **cell adhesion molecules** on lymphocytes and **endothelial cells** (vessel-lining cells). Exercise upregulates abundant lymphocyte **β2-adrenergic receptors**, so catecholamines increase adhesion molecule expression, driving **rolling**, **adhesion** and **[[Mechanisms of Exercise-Induced Immune Changes#4. Where the cells come from and how they cross the wall|diapedesis]]** (squeezing between endothelial cells).
 
-1. Raised cardiac output increases vessel wall shear stress, washing leukocytes into circulation (demargination).
-2. Immune cells enter the blood from the spleen, thymus, lymph nodes, bone marrow and lung.
-3. Leukocytes leave blood by transmigration through vessel walls, entering lung mucosa, skin and gut.
-4. Cell adhesion molecules on lymphocytes and endothelial cells play a crucial role in lymphocyte trafficking.
-5. Lymphocytes express high numbers of β2-adrenergic receptors, which exercise upregulates.
-6. Catecholamine activation of β2-adrenergic receptors raises cell adhesion molecule expression on lymphocytes, driving migration.
+1. Raised cardiac output increases vessel wall shear stress, washing leukocytes into blood (demargination).
+2. Immune cells enter the circulation from the spleen, thymus, lymph nodes, bone marrow and lung.
+3. Cells exit blood into lung mucosa, skin and gut by transmigration, contributing to post-exercise count drops.
+4. Cell adhesion molecules on lymphocytes and endothelial cells mediate this vessel wall crossing.
+5. Exercise upregulates lymphocyte β2-adrenergic receptors, which are abundant on lymphocytes.
+6. Catecholamines activate β2-adrenergic receptors to raise adhesion molecule expression and drive migration.
 7. Lymphocytes cross the vessel wall into tissue in three steps: rolling, adhesion and diapedesis.
 
 ## D. What the changes mean
@@ -43,13 +46,14 @@ During exercise, raised cardiac output increases **shear stress** along vessel w
 > [!tip] Reuse
 > [[H10 J-shaped curve and open window hypothesis#C. The open window|H10 § C]]: prolonged exhaustive exercise temporarily suppresses immunity, with lower salivary immunoglobulin A, altered white cell function and low lymphocytes and NK cells.
 
-The immune outcome of these mechanisms depends on exercise intensity, duration and recovery. A single bout of acute moderate exercise typically enhances **immune surveillance**, the body's routine patrol for pathogens and abnormal cells. It raises NK cell activity, mobilises T cells into the circulation, causes a brief rise in IL-6 and produces anti-inflammatory effects. By contrast, a prolonged, very intense bout ends in temporary immune suppression (the [[Exercise and Infection Risk – J-Shaped Curve and Open Window#5. The open window hypothesis|open window]]). Over time, repeated moderate bouts with adequate recovery cause repeated mobilisation and redistribution of immune cells, leading to adaptations in both the immune system and the neuroendocrine response.
+The net effect of this mobilisation and tissue trafficking depends on exercise dose and recovery. A single moderate bout strengthens **immune surveillance** (patrol for pathogens and abnormal cells) by boosting NK cell activity and T cell mobilisation into tissues, whereas a prolonged, exhaustive bout leaves temporary suppression during the [[Exercise and Infection Risk – J-Shaped Curve and Open Window#5. The open window hypothesis|open window]]. Repeated moderate bouts with adequate recovery build lasting adaptations. In the immune system, this maintains resting leukocyte counts while improving cell trafficking, raising **[[T Cells and Antigen Presentation#2. Three kinds of T cell|regulatory T cells (Tregs)]]** and anti-inflammatory cytokines, lowering baseline **[[Inflammation – Acute, Chronic and CRP#5. C-reactive protein|C-reactive protein (CRP)]]** and chronic inflammation, preserving **[[B Cells and Antibodies#4. The five isotypes|salivary immunoglobulin A (IgA)]]** and slowing [[Chronic Exercise and Immune Function – Moderate versus High Intensity#2. Chronic moderate exercise with adequate recovery|age-related immune decline]]. In the neuroendocrine system, the catecholamine and cortisol stress response becomes more controlled and less exaggerated across bouts.
 
-1. Acute moderate exercise enhances immune surveillance by raising NK cell activity and mobilising T cells.
-2. A moderate bout causes a brief rise in IL-6 and produces anti-inflammatory effects.
-3. By contrast, a prolonged, very intense bout ends in temporary immune suppression (the open window).
-4. Repeated moderate bouts with adequate recovery repeatedly mobilise and redistribute immune cells.
-5. Over time, this leads to adaptations in both the immune system and the neuroendocrine response.
+1. A single moderate bout enhances immune surveillance by raising NK cell activity and T cell mobilisation.
+2. A prolonged, exhaustive bout instead produces temporary immune suppression during the open window.
+3. Repeated moderate bouts keep resting leukocyte counts unchanged while making immune cell trafficking more efficient.
+4. Immune adaptations raise Tregs and anti-inflammatory cytokines while lowering baseline CRP and chronic inflammation.
+5. Repeated moderate training also preserves salivary IgA and slows age-related immune decline.
+6. Neuroendocrine adaptation produces a more controlled, less exaggerated catecholamine and cortisol response to moderate bouts. [not in slides]
 
 > [!info] Connecting concepts
 > [[CC07 Cytokines and myokines]] · [[CC08 Chronic inflammation, CRP and exercise]]
