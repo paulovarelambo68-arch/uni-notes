@@ -14,9 +14,9 @@
 The exercise dose decides the direction of the immune response: moderate activity supports defence at both timescales, whereas intense or frequent training without recovery can suppress it.
 
 1. Acute moderate exercise enhances immune surveillance, increasing NK cell activity and mobilising T cells.
-2. It also produces a brief rise in IL-6 and IL-15 with anti-inflammatory effects.
-3. Acute intense or prolonged exercise can create a 3 to 72 hour open window of temporary suppression.
-4. This acute suppression involves lymphocytopenia, reduced NK cell cytotoxicity, and higher cortisol and catecholamines.
+2. It also produces a brief rise in IL-6 and [[Chronic Exercise and Immune Function – Moderate versus High Intensity#5. The whole picture|IL-15]] with anti-inflammatory effects.
+3. Acute intense or prolonged exercise can create a 3 to 72 hour [[Exercise and Infection Risk – J-Shaped Curve and Open Window#5. The open window hypothesis|open window]] of temporary suppression.
+4. This acute suppression involves [[Chronic Exercise and Immune Function – Moderate versus High Intensity#5. The whole picture|lymphocytopenia]], reduced NK cell cytotoxicity, and higher cortisol and catecholamines.
 5. Chronic moderate exercise lowers baseline inflammation and improves immune regulation.
 6. Chronic frequent intense exercise without enough recovery risks cumulative immunosuppression, persistent inflammation, and raised stress hormones.
 7. It also reduces antibody responses and increases susceptibility to infections, especially URTIs.
@@ -37,7 +37,7 @@ The exercise dose decides the direction of the immune response: moderate activit
 
 Regular moderate exercise with adequate recovery repeatedly mobilises and redistributes immune cells, so both the immune system and the **neuroendocrine** (nerve and hormone) response adapt. Over time, resting blood **leukocyte** (white blood cell) numbers stay unchanged, while immune cell trafficking between blood and tissues becomes more efficient.
 
-Both innate and adaptive immune regulation improve, supported by more T cells, including **regulatory T cells (Tregs)** that suppress immune responses. At baseline, pro-inflammatory **cytokines** (immune signalling proteins) fall and anti-inflammatory cytokines rise, reducing chronic low-grade inflammation and lowering resting **C-reactive protein (CRP)**, a liver marker of inflammation. Long-term moderate training also slows age-related immune decline (less **immunosenescence**) and maintains or increases salivary **immunoglobulin A (IgA)**, an antibody abundant in saliva.
+Both innate and adaptive immune regulation improve, supported by more T cells, including **[[T Cells and Antigen Presentation#2. Three kinds of T cell|regulatory T cells (Tregs)]]** that suppress immune responses. At baseline, pro-inflammatory **cytokines** (immune signalling proteins) fall and anti-inflammatory cytokines rise, reducing chronic low-grade inflammation and lowering resting **[[Inflammation – Acute, Chronic and CRP#5. C-reactive protein|C-reactive protein (CRP)]]**, a liver marker of inflammation. Long-term moderate training also slows age-related immune decline (less **[[Chronic Exercise and Immune Function – Moderate versus High Intensity#2. Chronic moderate exercise with adequate recovery|immunosenescence]]**) and maintains or increases salivary **[[B Cells and Antibodies#4. The five isotypes|immunoglobulin A (IgA)]]**, an antibody abundant in saliva.
 
 1. Regular moderate bouts with adequate recovery adapt immune and neuroendocrine responses through repeated cell mobilisation and redistribution.
 2. Resting blood leukocyte numbers stay unchanged, while immune cell trafficking becomes more efficient.
@@ -54,7 +54,7 @@ Both innate and adaptive immune regulation improve, supported by more T cells, i
 | Lower monocyte and macrophage responsiveness | Desensitised signalling | Reduced pathogen recognition |
 | Higher inflammatory cytokines: IL-6 and **tumour necrosis factor alpha** (TNF-α) | Persistent muscle and tissue stress | Low-grade systemic inflammation |
 
-Frequent high-intensity training keeps catecholamines and cortisol chronically raised, which suppresses NK cell activity and reduces early antiviral defence. **Neutrophils** (phagocytic white blood cells) show impaired **phagocytosis** (engulfing and digesting microbes) and **oxidative burst** (reactive oxygen killing of microbes), slowing bacterial clearance. Monocytes and macrophages develop **desensitised signalling**, reducing pathogen recognition. Persistent muscle and tissue stress also elevates inflammatory cytokines, including IL-6 and TNF-α, causing low-grade systemic inflammation. Under high intensity, IL-6 uses a different signalling mechanism, so it tends to be pro-inflammatory and adds to exercise-induced inflammation.
+Frequent high-intensity training keeps catecholamines and cortisol chronically raised, which suppresses NK cell activity and reduces early antiviral defence. **Neutrophils** (phagocytic white blood cells) show impaired **[[Innate Immunity – Pathogen Recognition and Phagocytosis#2. Phagocytosis: who does it and the three steps|phagocytosis]]** (engulfing and digesting microbes) and **[[Lung Immune Cells – Toll-like Receptors, Macrophages and Neutrophils#6. The oxidative burst|oxidative burst]]** (reactive oxygen killing of microbes), slowing bacterial clearance. Monocytes and macrophages develop **[[Chronic Exercise and Immune Function – Moderate versus High Intensity#3. Chronic high-intensity exercise|desensitised signalling]]**, reducing pathogen recognition. Persistent muscle and tissue stress also elevates inflammatory cytokines, including IL-6 and TNF-α, causing low-grade systemic inflammation. Under high intensity, IL-6 uses a [[IL-6 in Exercise#5. The IL-6 paradox|different signalling mechanism]], so it tends to be pro-inflammatory and adds to exercise-induced inflammation.
 
 1. Chronic catecholamine and cortisol exposure lowers NK cell activity, reducing early antiviral defence.
 2. Impaired neutrophil phagocytosis and oxidative burst slow bacterial clearance.
@@ -64,7 +64,7 @@ Frequent high-intensity training keeps catecholamines and cortisol chronically r
 
 ## E. Are athletes immunocompromised
 
-Athletes do not present with the serious illnesses normally associated with **immunodeficiency**, experiencing only URTIs. However, repeated patterns of training before full recovery may eventually lead to **chronic immunosuppression**. This results from small changes across several immune parameters. It is therefore crucial to balance exercise intensity with rest, nutrition, and recovery strategies.
+Athletes do not present with the serious illnesses normally associated with **immunodeficiency**, experiencing only URTIs. However, repeated patterns of training before full recovery may eventually lead to **[[Chronic Exercise and Immune Function – Moderate versus High Intensity#4. Are athletes immunocompromised?|chronic immunosuppression]]**. This results from small changes across several immune parameters. It is therefore crucial to balance exercise intensity with rest, nutrition, and recovery strategies.
 
 1. Athletes do not get serious illnesses of immunodeficiency, presenting only with URTIs.
 2. Repeated training before full recovery may eventually lead to chronic immunosuppression.

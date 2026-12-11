@@ -34,7 +34,7 @@
 > [!tip] Reuse
 > [[H10 J-shaped curve and open window hypothesis#C. The open window|H10 § C]]: prolonged exhaustive exercise reduces immunity for 3 to 72 hours, most consistently lowering salivary immunoglobulin A alongside altered white blood cell counts and function.
 
-During a strenuous acute bout, circulating **leukocytes** (white blood cells) and muscle IL-6 rise; in the hours afterwards, lymphocytes and NK cells dip lowest at 2 to 6 hours while neutrophils stay raised; by the next day, circulating lymphocyte and NK cell counts recover within 24 hours.
+During a strenuous acute bout, circulating **leukocytes** (white blood cells) and [[IL-6 in Exercise#1. Two sources, two faces|muscle IL-6]] rise; in the hours afterwards, lymphocytes and [[Complement and Natural Killer Cells#4. Natural killer cells|NK cells]] [[Mechanisms of Exercise-Induced Immune Changes#3. What the cell counts do during and after a hard bout|dip lowest at 2 to 6 hours]] while neutrophils stay raised; by the next day, circulating lymphocyte and NK cell counts recover within 24 hours.
 
 1. During a strenuous acute bout, circulating leukocytes and muscle IL-6 rise.
 2. Hours afterwards, lymphocytes and NK cells dip lowest (2 to 6 hours) while neutrophils stay raised.

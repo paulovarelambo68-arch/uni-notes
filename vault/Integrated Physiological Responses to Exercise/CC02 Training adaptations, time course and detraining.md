@@ -19,22 +19,22 @@ Training stimulates structural and functional adaptations to improve performance
 
 ## B. Adaptations by system
 
-Endurance training remodels metabolic, cardiovascular and respiratory systems to raise **maximal oxygen uptake** (**VO₂max**), whereas anaerobic and resistance training produce distinct changes.
+[[M3 Signalling after endurance and resistance exercise#Endurance adaptations (chronic, weeks of training)|Endurance training]] remodels metabolic, cardiovascular and respiratory systems to raise **[[Oxygen Uptake – VO2, VO2max and the Lactate Threshold#3. The ceiling: VO2max and how it is tested|maximal oxygen uptake]]** (**VO₂max**), whereas anaerobic and [[M3 Signalling after endurance and resistance exercise#Resistance adaptations (chronic, weeks of training)|resistance training]] produce distinct changes.
 
 | System | Adaptation | Effect |
 | --- | --- | --- |
 | Metabolic | Larger, more numerous mitochondria; twofold aerobic enzymes in 5 to 10 days | Higher aerobic energy capacity |
-| Metabolic | Lower lactate formation and faster lactate clearance | Delays onset of blood lactate accumulation (OBLA) |
+| Metabolic | Lower lactate formation and faster lactate clearance | Delays [[Oxygen Uptake – VO2, VO2max and the Lactate Threshold#4. How much of the ceiling you can use: the lactate threshold\|onset of blood lactate accumulation (OBLA)]] |
 | Cardiovascular | Higher stroke volume; lower resting and submaximal HR | Greater cardiac efficiency and VO₂max |
 | Blood | Higher plasma volume and red blood cells | Better thermoregulation and oxygen (O₂) carriage |
 | Muscle vessels | Higher capillary density through angiogenesis | Enhanced O₂ diffusion and nutrient exchange |
 | Respiratory | Higher ventilatory efficiency, deeper slower breaths, stronger muscles | Lower ventilatory equivalent for O₂, later fatigue |
 
-1. Endurance training causes **eccentric left ventricular hypertrophy** (larger chamber), whereas resistance training causes **concentric hypertrophy** (thicker walls). [textbook]
-2. Higher **stroke volume** (**SV**) with maintained maximal HR raises maximal cardiac output and VO₂max.
-3. **Anaerobic training** increases anaerobic substrates, glycogen and glycolytic enzymes, boosting anaerobic glucose breakdown.
-4. Anaerobic training also raises the capacity to generate and tolerate high blood lactate in all-out effort.
-5. Over 24 months, aerobic enzymes rise most, ahead of fast-twitch oxidative potential, glycogen, capillaries and VO₂max.
+1. Endurance training causes **eccentric left ventricular hypertrophy** (larger chamber), whereas resistance training causes **[[Hypertension – Causes, Mechanisms, Consequences and Treatment#8. Ventricular hypertrophy|concentric hypertrophy]]** (thicker walls). [textbook]
+2. Higher **[[Pressure–Volume Loop, Starling’s Law and Contractility#3. Starling's law of the heart|stroke volume]]** (**SV**) with maintained maximal HR raises maximal cardiac output and VO₂max.
+3. **Anaerobic training** increases anaerobic substrates, glycogen and glycolytic enzymes, boosting [[Glycolysis#4. Two fates of pyruvate|anaerobic glucose breakdown]].
+4. Anaerobic training also raises the capacity to generate and tolerate [[Acid–Base Balance in Exercise – Buffers, Ventilation and the Kidney#6. Blood pH and lactate in all-out exercise|high blood lactate]] in all-out effort.
+5. Over 24 months, aerobic enzymes rise most, ahead of [[K1 E–C coupling and fibre types#B) Skeletal muscle fibre types|fast-twitch]] oxidative potential, glycogen, capillaries and VO₂max.
 
 ## C. Detraining
 

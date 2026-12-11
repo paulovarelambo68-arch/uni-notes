@@ -15,7 +15,7 @@
 > [!tip] Reuse
 > [[H8 Acute and chronic exercise at moderate and high intensity#C. Chronic moderate exercise|H8 § C]]: regular moderate training with recovery improves trafficking and regulation, raises regulatory T cells, lowers baseline inflammation and C-reactive protein, slows immunosenescence, and maintains or raises salivary immunoglobulin A (IgA).
 
-One moderate bout enhances **immune surveillance** (pathogen patrol), raising **natural killer (NK) cell** activity, mobilising **T cells**, and briefly raising anti-inflammatory **interleukin-6 (IL-6)** and **interleukin-15 (IL-15)**.
+One moderate bout enhances **immune surveillance** (pathogen patrol), raising **[[Complement and Natural Killer Cells#4. Natural killer cells|natural killer (NK) cell]]** activity, mobilising **T cells**, and briefly raising anti-inflammatory **[[IL-6 in Exercise#4. Immune effects of exercise-induced IL-6|interleukin-6 (IL-6)]]** and **[[Chronic Exercise and Immune Function – Moderate versus High Intensity#5. The whole picture|interleukin-15 (IL-15)]]**.
 
 1. One moderate bout enhances immune surveillance by raising NK cell activity and mobilising T cells.
 2. It briefly raises IL-6 and IL-15, producing anti-inflammatory effects.
@@ -48,9 +48,9 @@ One moderate bout enhances **immune surveillance** (pathogen patrol), raising **
 
 Moderate exercise enhances surveillance and regulation, whereas intense exertion without recovery suppresses immunity.
 
-1. Adrenaline, noradrenaline and cortisol adapt moderately, but rise higher intensely and suppress NK cells chronically.
+1. [[Mechanisms of Exercise-Induced Immune Changes#1. Three messengers|Adrenaline, noradrenaline and cortisol]] adapt moderately, but rise higher intensely and suppress NK cells chronically.
 2. IL-6 is brief and anti-inflammatory moderately, but rises up to 100-fold and turns pro-inflammatory chronically.
-3. Moderate exercise mobilises neutrophils, raises regulatory T cells and NK activity, and maintains salivary IgA.
+3. Moderate exercise mobilises neutrophils, raises [[T Cells and Antigen Presentation#2. Three kinds of T cell|regulatory T cells]] and NK activity, and maintains [[B Cells and Antibodies#4. The five isotypes|salivary IgA]].
 4. Intense exercise raises neutrophils while dropping lymphocytes, NK cells and salivary IgA, impairing chronic function.
 
 > [!info] Connecting concepts

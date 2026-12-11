@@ -9,13 +9,13 @@
 
 ## A. The pacemaker potential
 
-Excitation starts spontaneously in **pacemaker cells** of the **sinoatrial (SA) node**, which have unstable resting potentials and drive the conducting system.
+Excitation starts spontaneously in **[[Pacemaker Cells and Autonomic Control of Heart Rate#1. The excitation-conduction system|pacemaker cells]]** of the **sinoatrial (SA) node**, which have unstable resting potentials and drive the conducting system.
 
 1. SA node cells fire spontaneously with only three action potential phases: 4, 0 and 3.
 2. **Phase 4** (the **pacemaker potential**) depolarises slowly towards threshold from an initial −60 to −70 mV.
-3. The **funny current** (**if**), an inward sodium (Na⁺) current, progressively depolarises the cell in phase 4.
-4. Falling potassium (K⁺) permeability (**GK**) reduces outward K⁺ current (**iK**), letting inward if increasingly dominate.
-5. **Phase 0** is a slow calcium (Ca²⁺) upstroke (**iCa**), because nodal cells lack functional fast Na⁺ channels.
+3. The **[[Pacemaker Cells and Autonomic Control of Heart Rate#2. The SA node action potential|funny current]]** (**if**), an inward sodium (Na⁺) current, progressively depolarises the cell in phase 4.
+4. Falling [[Cardiac Action Potential – Resting Potential, Phases and Refractory Period#2. The resting membrane|potassium (K⁺) permeability]] (**GK**) reduces outward K⁺ current (**iK**), letting inward if increasingly dominate.
+5. **Phase 0** is a slow calcium (Ca²⁺) upstroke (**iCa**), because nodal cells lack functional [[Cardiac Action Potential – Resting Potential, Phases and Refractory Period#3. The five phases|fast Na⁺ channels]].
 6. **Phase 3** (repolarisation) returns voltage downward through outward K⁺ current (iK), restarting the pacemaker climb.
 
 ## B. Sympathetic speeding
@@ -24,15 +24,15 @@ Sympathetic cardiac nerves raise **heart rate (HR)** during exercise by steepeni
 
 1. Sympathetic nerve endings release **noradrenaline**, which binds **β1-adrenergic receptors** on SA node cells.
 2. Receptor binding raises intracellular **cyclic AMP**, an internal signalling messenger that increases the funny current (if).
-3. Cyclic AMP also activates **protein kinase A (PKA)**, which phosphorylates Ca²⁺ channels to increase inward iCa.
+3. Cyclic AMP also activates **[[Excitation–Contraction Coupling – Calcium Cycle and Sympathetic Stimulation#4. Sympathetic stimulation: more force, faster, and faster relaxation|protein kinase A (PKA)]]**, which phosphorylates Ca²⁺ channels to increase inward iCa.
 4. Larger inward if and iCa steepen phase 4, so threshold arrives earlier and SA node firing increases.
-5. In working cardiac muscle, PKA raises repolarising iK, shortening the action potential so duration cannot limit HR.
+5. In working cardiac muscle, PKA raises repolarising iK, [[Cardiac Action Potential – Resting Potential, Phases and Refractory Period#4. Why the plateau is long|shortening the action potential]] so duration cannot limit HR.
 
 ## C. Parasympathetic slowing
 
 Parasympathetic fibres of the **vagus nerve** slow HR by making the SA node more negative (**hyperpolarisation**) and flattening its slope.
 
-1. Vagal fibres release **acetylcholine (ACh)**, which binds **muscarinic M2 receptors** on SA node pacemaker cells.
+1. Vagal fibres release **acetylcholine (ACh)**, which binds **[[Pacemaker Cells and Autonomic Control of Heart Rate#3. Autonomic control of heart rate|muscarinic M2 receptors]]** on SA node pacemaker cells.
 2. M2 binding opens ACh-sensitive K⁺ channels (**KACh**), raising GK so outward K⁺ hyperpolarises the cell.
 3. ACh also lowers intracellular cyclic AMP, opposing sympathetic drive and reducing inward if and iCa.
 4. A more negative starting voltage and flatter slope delay threshold, slowing SA node discharge and HR.
@@ -49,6 +49,6 @@ Resting, exercise and trained heart rates depend on how vagal and sympathetic in
 | Phase 4 effect | Steeper slope | Hyperpolarisation, flatter slope |
 | Heart rate | Increases | Decreases |
 
-1. Left alone, the SA node fires at about 100 beats/min; resting HR is 60 to 70 beats/min.
+1. Left alone, the SA node [[Pacemaker Cells and Autonomic Control of Heart Rate#4. Why the SA node is the pacemaker, and the heart without nerves|fires at about 100 beats/min]]; resting HR is 60 to 70 beats/min.
 2. Vagal input slows HR at rest; sympathetic drive can raise HR to 180 beats/min during heavy exercise.
 3. Endurance training increases parasympathetic tone and lowers sympathetic activity, reducing resting and submaximal HR and aiding recovery.

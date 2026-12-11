@@ -12,12 +12,12 @@
 Acute inflammation is a healthy response that kills microbes, heals wounds and regenerates tissue, so early treatment stays brief.
 
 1. Pain and loss of function prevent further injury, while extra blood flow and immune cells guard against infection.
-2. **Cryotherapy** (ice) within 24 to 48 hours slows pain signals, causes vasoconstriction and limits secondary ischaemic injury.
+2. **Cryotherapy** (ice) within 24 to 48 hours slows pain signals, causes vasoconstriction and limits [[Inflammation – Acute, Chronic and CRP#3. Helpful or harmful: to treat or not|secondary ischaemic injury]].
 3. Short-term topical or oral **non-steroidal anti-inflammatory drugs (NSAIDs)**, such as ibuprofen, block **prostaglandins** to curb inflammation.
 
 ## B. When inflammation stays on
 
-**Chronic inflammation** occurs when the immune system stays activated rather than resolving within days.
+**[[Inflammation – Acute, Chronic and CRP#4. Chronic inflammation|Chronic inflammation]]** occurs when the immune system stays activated rather than resolving within days.
 
 1. A persistent stimulus, such as an ongoing infection, keeps the immune system continuously switched on.
 2. Failed immune regulation drives chronic inflammation in autoimmune diseases such as rheumatoid arthritis.
@@ -26,10 +26,10 @@ Acute inflammation is a healthy response that kills microbes, heals wounds and r
 
 ## C. CRP
 
-**C-reactive protein (CRP)** is an **acute-phase protein** synthesised in the liver in response to injury and used to track inflammation.
+**[[Inflammation – Acute, Chronic and CRP#5. C-reactive protein|C-reactive protein (CRP)]]** is an **acute-phase protein** synthesised in the liver in response to injury and used to track inflammation.
 
 1. **Interleukin-6 (IL-6)** triggers liver production of acute-phase proteins like CRP, which helps manage minor exercise damage.
-2. CRP functions as a **pattern recognition receptor (PRR)**, activates **complement**, acts as an **opsonin** and regulates inflammation.
+2. CRP functions as a **[[Innate Immunity – Pathogen Recognition and Phagocytosis#1. How innate cells know an enemy|pattern recognition receptor (PRR)]]**, activates **[[Complement and Natural Killer Cells#1. What complement is|complement]]**, acts as an **[[Complement and Natural Killer Cells#3. The three functions|opsonin]]** and regulates inflammation.
 3. As a non-specific marker, CRP screens for infection, chronic inflammation or heart disease and monitors known conditions.
 4. In athletes, persistently elevated baseline CRP can signal chronic overload, systemic stress or inadequate recovery between blocks.
 
@@ -38,8 +38,8 @@ Acute inflammation is a healthy response that kills microbes, heals wounds and r
 Exercise dose decides whether inflammation helps or harms: moderate activity lowers baseline inflammation, while unrecovered intense training raises it.
 
 1. During a single bout, muscle IL-6 raises anti-inflammatory **interleukin-10 (IL-10)** and **interleukin-1 receptor antagonist (IL-1ra)**.
-2. Acute muscle IL-6, acting as a **myokine** (muscle cytokine), also lowers pro-inflammatory **tumour necrosis factor alpha (TNF-α)**.
+2. Acute muscle IL-6, acting as a **[[IL-6 in Exercise#1. Two sources, two faces|myokine]]** (muscle cytokine), also lowers pro-inflammatory **tumour necrosis factor alpha (TNF-α)**.
 3. Regular moderate exercise with adequate recovery lowers baseline inflammation, reduces CRP and curbs chronic low-grade inflammation.
-4. Regular moderate training also increases **regulatory T cells (Tregs)** and shifts baseline cytokines towards anti-inflammatory signals.
+4. Regular moderate training also increases **[[T Cells and Antigen Presentation#2. Three kinds of T cell|regulatory T cells (Tregs)]]** and shifts baseline cytokines towards anti-inflammatory signals.
 5. Frequent intense exercise without recovery raises inflammatory IL-6 and TNF-α, driving low-grade systemic inflammation.
-6. In the **IL-6 paradox**, chronically raised IL-6 from inflamed tissue, including **visceral fat**, associates with cardiometabolic disease.
+6. In the **[[IL-6 in Exercise#5. The IL-6 paradox|IL-6 paradox]]**, chronically raised IL-6 from inflamed tissue, including **visceral fat**, associates with cardiometabolic disease.
