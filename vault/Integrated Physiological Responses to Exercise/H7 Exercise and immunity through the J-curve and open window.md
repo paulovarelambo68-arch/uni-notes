@@ -21,7 +21,7 @@
 ## C. The open window
 
 > [!tip] Reuse
-> [[H10 J-shaped curve and open window hypothesis#C. The open window|H10 § C]]: prolonged exhaustive exercise lowers immunity for 3 to 72 hours; reduced salivary immunoglobulin A (IgA) is most consistent, with altered white cell counts and function (many ultramarathon studies).
+> [[H10 J-shaped curve and open window hypothesis#C. The open window|H10 § C]]: prolonged exhaustive exercise lowers immunity for 3 to 72 hours; reduced upper-airway salivary immunoglobulin A (IgA) is most consistent, alongside lower NK killing ability and altered white-cell function.
 
 > [!tip] Reuse
 > [[H9 Mechanisms of exercise-induced immune changes#B. Leukocyte counts during and after exercise|H9 § B]]: neutrophils rise during and after strenuous exercise; lymphocytes and NK cells rise, then fall lowest 2 to 6 hours after intense, prolonged exercise and recover within 24 hours.
