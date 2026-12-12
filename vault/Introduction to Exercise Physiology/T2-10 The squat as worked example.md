@@ -46,11 +46,11 @@ The squat is a compound, multi-joint exercise with three phases. The force-time 
 
 A **movement compensation** is the body seeking the path of least resistance when it lacks joint mobility, stability or neuromuscular control. Ideal technique maximises muscle recruitment and minimises injury risk.
 
-| Compensation | Causes | Solutions |
-| --- | --- | --- |
-| Limited ankle dorsiflexion | Previous injury, high heels, poor posture, tight soleus (calf muscle) | Calf and soleus stretching, heels on a step lowered progressively, forefoot bounding |
-| Loss of neutral spine | Too much sitting ("gorilla posture"), quad dominance, poor ankle mobility | Hip flexor stretching, posterior chain and core strengthening, hip and upper back mobility |
-| Knees cave inward | Weak glutes, poor recruitment, sitting, weak gluteus medius (females) | Glute bridges, hip thrusts; monster walks, step-ups, lunges |
+| Compensation               | Causes                                                                    | Solutions                                                                                  |
+| -------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| Limited ankle dorsiflexion | Previous injury, high heels, poor posture, tight soleus (calf muscle)     | Calf and soleus stretching, heels on a step lowered progressively, forefoot bounding       |
+| Loss of neutral spine      | Too much sitting ("gorilla posture"), quad dominance, poor ankle mobility | Hip flexor stretching, posterior chain and core strengthening, hip and upper back mobility |
+| Knees cave inward          | Weak glutes, poor recruitment, sitting, weak gluteus medius (females)     | Glute bridges, hip thrusts; monster walks, step-ups, lunges                                |
 
 ## Conclusion
 

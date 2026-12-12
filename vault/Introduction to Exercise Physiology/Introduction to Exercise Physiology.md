@@ -19,7 +19,7 @@
 
 - [[T2-01 Sarcopenia and ageing muscle]]
 - [[T2-02 Length-tension and load-velocity relationships]]
-- [[T2-03 Extra definition pairs]]
+- [[T2-03 Extra definition pairs]] 
 - [[T2-04 Tissue repair phases]]
 - [[T2-05 Central versus peripheral fatigue]]
 - [[T2-06 Muscle spindle and Golgi tendon organ reflexes]]

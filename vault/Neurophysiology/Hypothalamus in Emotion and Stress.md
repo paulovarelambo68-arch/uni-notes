@@ -38,7 +38,7 @@ The sympathetic nerves and the catecholamines together produce sympathetic activ
 
 The slow arm deals with ==prolonged stress==, and it works through hormones carried in the blood. It runs in three steps. First, the hypothalamus releases ==CRH (corticotropin releasing hormone)==. Second, CRH makes the ==anterior pituitary==, the front part of the pituitary gland, release ==ACTH== into the blood. Third, ACTH reaches the ==adrenal cortex== and makes it release ==steroid hormones==, the ==mineralocorticoids and the glucocorticoids==. The main glucocorticoid is ==cortisol==. Because the chain runs from the hypothalamus to the pituitary to the adrenal gland, it is called the **HPA axis**, for ==hypothalamic, pituitary, adrenal==.
 
-![[EM_slide08_stress_response.png]]
+![[EM_slide08_stress_response.png|700]]
 
 The left half of the drawing is short term stress, with nerve impulses running from the hypothalamus through the spinal cord to the adrenal medulla. The right half is prolonged stress, with CRH from the hypothalamus, ACTH from the anterior pituitary carried in the blood, and the adrenal cortex releasing its steroid hormones. Both halves start in the hypothalamus but end in different parts of the same gland.
 

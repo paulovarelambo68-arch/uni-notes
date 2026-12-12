@@ -66,7 +66,7 @@ A later study tried a smaller dose taken closer to exercise (Andersen et al., 20
 
 With ==37 g of sucrose taken 5 minutes before== exercise, heart rate stayed near 110 beats per minute and exertion near 9. This effect lasted longer than that of 75 g taken 40 minutes before. The smaller dose is also more convenient and adds fewer calories, which matters because sugar before every activity can cause weight gain.
 
-![[McA_slide14_sucrose_before_exercise.png]]
+![[McA_slide14_sucrose_before_exercise.png|391]]
 
 Panel A plots heart rate in beats per minute and panel B perceived exertion on the Borg scale, both against minutes of exercise. Filled squares are the placebo, filled circles sucrose taken 5 minutes before, and open circles sucrose taken 40 minutes before. The placebo line makes a hump peaking at about 7 minutes, which is the struggle before the second wind. Both sucrose lines stay low and flat, because the sugar supplies in advance the fuel that the second wind would bring late. It is like filling the tank before setting off.
 

@@ -1,9 +1,6 @@
 
 > Discuss the physiological mechanisms underlying Delayed Onset Muscle Soreness (DOMS).
 
-> [!tip] Plan
-> Define → Symptoms → Eccentric → Sarcomeres → Ca²⁺ → Proteolysis → Inflammation → Soreness
-
 **Delayed onset muscle soreness (DOMS)** is delayed soreness after unfamiliar or strenuous exercise, especially eccentric work. This answer covers its symptoms, the exercise that causes it, muscle damage types, and the metabolic and inflammatory processes involved.
 
 ```mermaid
@@ -16,7 +13,6 @@ flowchart TD
     E --> F["Soreness, stiffness, force loss (peak 24–72 h)"]
 ```
 
-Redraw as six boxes in a vertical column joined by arrows, plus a dashed side arrow from box 3 to a CK box.
 
 ## Definition and symptoms
 
@@ -24,11 +20,11 @@ DOMS usually develops **12–24 h** after exercise and peaks at **24–72 h**. F
 
 ## Exercise that causes DOMS: eccentric strain
 
-**Eccentric actions**, where muscle produces force while lengthening, cause the greatest DOMS. They generate very high force at a relatively low energy cost. **Non-uniform sarcomere strain** then exposes some sarcomeres to disproportionately high stretch. Novel lengthening contractions and a large ROM add unfamiliar loading that the muscle has not yet adapted to. The classic example is **downhill running**, which repeatedly loads the quadriceps eccentrically with every stride. It produces more soreness and temporary strength loss than level running. Level running raises blood lactate yet leaves no residual soreness, so lactate is not the cause [not in slides].
+**Eccentric actions**, where muscle produces force while lengthening, cause the greatest DOMS. They generate very high force at a relatively low energy cost. **Non-uniform sarcomere strain** then exposes some sarcomeres to disproportionately high stretch. Novel lengthening contractions and a large ROM add unfamiliar loading that the muscle has not yet adapted to. The classic example is **downhill running**, which repeatedly loads the quadriceps eccentrically with every stride. It produces more soreness and temporary strength loss than level running. 
 
-## Types of muscle damage: sarcomere disruption
+## Types of muscle damage: EIMD and DOMS
 
-DOMS is distinct from **exercise-induced muscle damage (EIMD)** and clinical **muscle injury**. Injury is pathological strain, tear or contusion, with immediate pain, often needing graded rehabilitation. EIMD is a structural and functional disturbance after demanding, unfamiliar exercise. Its core is **sarcomere and cytoskeletal disruption**, seen as microtears in muscle fibres. The connective tissue around fibres can also be overstretched and torn. Damaged membranes leak **creatine kinase (CK)** and **myoglobin** into the blood. CK is only an indirect marker, not a direct measure of damage. Soreness is not caused by one single microtear event.
+**Exercise-induced muscle damage (EIMD)** is the structural and functional disturbance after demanding, unfamiliar exercise. DOMS is the delayed, perceived symptom of EIMD, summarised as microtrauma plus inflammation. The core lesion is **sarcomere and cytoskeletal disruption**, with microtears and overstretched connective tissue. Damaged membranes leak **creatine kinase (CK)** and **myoglobin** into blood. Soreness is not caused by a single microtear. It reflects mechanical disruption, altered excitation–contraction function and the inflammation that follows, which explains the delay. Damage and soreness can therefore dissociate: peak soreness does not track CK [not in slides]. CK is an indirect marker. Clinical **muscle injury** differs again: a strain, tear or contusion with immediate pain, needing rehabilitation.
 
 ## Metabolic processes: Ca²⁺ dysregulation
 
@@ -42,6 +38,3 @@ Damaged tissue and proteolysis products trigger the **inflammatory phase** of re
 
 In summary, DOMS reflects eccentric strain, sarcomere disruption, Ca²⁺ dysregulation, then proteolysis and inflammation. A **repeated bout** of similar exercise produces less soreness, strength loss and CK response.
 
-> [!question] Variants
-> 1. "Explain why eccentric exercise causes more muscle damage and soreness than concentric exercise." Keep the eccentric, damage and Ca²⁺ blocks and the diagram. Cut symptoms to two sentences and inflammation to three. Add a repeated bout effect block (less DOMS, strength loss, CK response and recovery time; neural, connective-tissue and sarcomere adaptations).
-> 2. "Describe the time course of DOMS and the repair processes that follow exercise-induced muscle damage." Keep the symptoms and inflammation blocks. Merge the eccentric, damage and Ca²⁺ blocks into one mechanism block. Add the proliferation phase (3–21 days: satellite cells, fibroblasts, collagen, angiogenesis) and the remodelling phase.

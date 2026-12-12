@@ -32,8 +32,6 @@ flowchart LR
   E --> G["Performance: peak force, RFD"]
 ```
 
-Redraw: three stacked boxes on the left, arrows into one central box, then one results box that splits into efficiency and performance.
-
 ## Efficiency and performance
 
 A **movement compensation** is the body seeking the path of least resistance. For example, video shows knees caving inward while EMG shows high quadriceps but low gluteal amplitude. This suggests **quad dominance**, corrected with hip-extension work such as glute bridges and hip thrusts. For performance, peak GRF and RFD are linked to sprint and jump ability. Left-right asymmetries above 10-15% may signal compensation or elevated injury risk. Fatigue appears as rising EMG amplitude, a shift to lower frequencies and altered technique on video. Repeat testing gives reliable pre- and post-intervention comparisons for evidence-based programming.
@@ -42,6 +40,3 @@ A **movement compensation** is the body seeking the path of least resistance. Fo
 
 Video shows what happens, force plates explain why, and EMG reveals which muscles act and when. Together they link technique, load and neural control to efficiency and performance.
 
-> [!question] Variants
-> 1. "Evaluate the role of video analysis, force plates and EMG in improving performance and preventing injury in sports and rehabilitation" (B4): keep the three technique blocks, but shorten them. Drop the integration block and diagram. Add a settings block (athlete monitoring, return-to-play, personalised rehab plans) and a limitations block (EMG is not force, cross-talk, superficial muscles only).
-> 2. "Using the squat, distinguish kinematic from kinetic analysis of movement": keep the video and force plate blocks. Cut EMG to one line inside the kinetics block. Add a block on squat phases and compensations (knee valgus, quad dominance) and their corrections.

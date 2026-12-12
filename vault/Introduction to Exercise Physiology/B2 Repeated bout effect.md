@@ -1,9 +1,6 @@
 
 > Explain how repeated bouts of exercise lead to reduced Delayed Onset Muscle Soreness (DOMS) and muscle damage over time.
 
-> [!tip] Plan
-> Define RBE, neural, sarcomeres, satellite cells, inflammation, outcomes, progression
-
 The **repeated bout effect (RBE)**: one bout of unaccustomed eccentric exercise reduces **delayed onset muscle soreness (DOMS)** and damage after a similar later bout. Neural, structural, cellular and inflammatory adaptations explain it.
 
 ```mermaid
@@ -16,8 +13,6 @@ flowchart TD
   C --> G[Inflammatory]
   D & E & F & G --> H[Repeated bout: less damage]
 ```
-
-Redraw: three boxes down, fan out to four side by side, then converge on one final box.
 
 ## Neural adaptations
 
@@ -43,6 +38,3 @@ DOMS normally begins 12–24 h after exercise and peaks at 24–72 h. A repeated
 
 Repeated bouts protect muscle through fast neural change, then structural and cellular remodelling. Training should therefore start light and progress gradually, with 48–72 h recovery between sessions.
 
-> [!question] Variants
-> 1. "Describe the repeated bout effect and the theories proposed to explain it." Keep all blocks; name neural, connective tissue and cellular theories in each heading; cut the downhill-running numbers to one sentence.
-> 2. "Explain how DOMS develops and how muscle adapts to protect against further damage." Add a first-bout block (eccentric strain, six DOMS phases); merge Neural into Structural; keep Inflammatory and Functional.

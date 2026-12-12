@@ -45,7 +45,7 @@ Both are **lower motor neurons**: alpha neurons make muscle contract, while gamm
 - Example: stretch a fibre to set lengths, stimulate at each, measure force
 - Total tension = active + passive; passive rises as titin is stretched
 
-![[T2-03_slide25_length_tension_curve.png]]
+![[T2-03_slide25_length_tension_curve.png|572]]
 
 ## e) Troponin and tropomyosin
 

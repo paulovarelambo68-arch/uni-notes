@@ -25,7 +25,7 @@ Two results follow further down the pathway. Little pyruvate is made, so the mus
 
 Fat cannot fill the gap either. Fats burn in a carbohydrate flame, because burning fat needs the Krebs cycle intermediates that carbohydrate supplies ([[Protein and the Metabolic Mill]]). So a muscle that cannot use its glycogen ==cannot make up the difference by burning fat==.
 
-![[McA_slide04_blocked_glycogenolysis.png]]
+![[McA_slide04_blocked_glycogenolysis.png|458]]
 
 The drawing shows a skeletal muscle fibre beside a capillary, a tiny blood vessel. At the top, myophosphorylase is crossed out in red, so glycogen cannot go down to glucose 1-P, although the route up through UDP glucose still builds it. The ladder of glycolysis, labelled anaerobic glycolysis, runs from glucose 6-P to pyruvate. Pyruvate either leaves as lactate for the capillary or enters the mitochondrion, labelled aerobic glycolysis. Glucose from the capillary joins at glucose 6-P, below the red cross, so like a side door into a locked warehouse, that entrance is the patient's lifeline.
 

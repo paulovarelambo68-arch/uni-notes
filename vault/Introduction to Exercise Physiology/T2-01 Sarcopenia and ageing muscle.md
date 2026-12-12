@@ -12,7 +12,7 @@ This answer covers how muscle changes with age and why. It then explains how res
 - Old mouse diaphragm makes less force, is slower to peak tension, and is stiffer
 - The result is **frailty**: weakness, weight loss, exhaustion, low activity, falls
 
-![[T2-01_slide14_ageing_atrophy_and_exercise.png]]
+![[T2-01_slide14_ageing_atrophy_and_exercise.png|496]]
 
 ## B. Causes of sarcopenia
 

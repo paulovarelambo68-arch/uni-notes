@@ -1,3 +1,4 @@
+
 > (A) Explain the length–tension relationship in skeletal muscle, including the contributions of active and passive tension (50%). (B) Explain the load–velocity (force–velocity) relationship, including eccentric contractions, and its implications for power output and athletic performance (50%).
 
 Part A explains how muscle length sets force through active and passive tension. Part B explains how load sets shortening speed, eccentric contraction, and what this means for power and performance.

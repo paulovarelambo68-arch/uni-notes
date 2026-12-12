@@ -55,7 +55,7 @@ A **motor pool** is all the alpha-motor neurons supplying one muscle (10-1000 MU
 - Amplitude rises: more MUs, initially higher firing rate, MU synchronisation, central drive
 - Spectrum shifts lower: peak moves from ~100 Hz towards ~60 Hz
 
-![[T2-05_slide11_emg_fatigue_spectrum_shift.png]]
+![[T2-05_slide11_emg_fatigue_spectrum_shift.png|524]]
 
 ## Conclusion
 

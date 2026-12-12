@@ -36,12 +36,7 @@ flowchart LR
     I --> P["Training prescription"]
 ```
 
-Redraw: three input boxes on the left, arrows into one central box, three output boxes on the right.
 
 ## Conclusion
 
 Integrated video, force plate and EMG data give objective, evidence-based decisions that improve performance and reduce injury risk in sport and rehabilitation.
-
-> [!question] Variants
-> 1. "Discuss how video analysis, force plates and EMG can be integrated to provide a comprehensive biomechanical assessment of movement." Keep Principles (expand with the data each tool gives) and Limitations and integration. Merge the three settings blocks into one short applications block. Add a squat worked example with eccentric, isometric and concentric phases.
-> 2. "Evaluate how movement analysis supports injury prevention and return-to-play after ACL injury." Keep Principles, Return-to-play testing and Limitations. Drop Athlete monitoring. Add a block on squat compensations (causes such as tight soleus or weak glutes, and their corrections).
