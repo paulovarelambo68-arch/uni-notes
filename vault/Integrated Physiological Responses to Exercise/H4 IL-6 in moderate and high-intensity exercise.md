@@ -45,22 +45,23 @@ Alongside mobilising fuel, acute muscle IL-6 shapes immune activity in four ways
 
 ## E. Moderate against high intensity and the IL-6 paradox
 
-Putting release size and these effects together, the net role of IL-6 depends on exercise intensity and whether exposure is acute or chronic.
+| Pattern                                            | Trigger and release                             | Net outcome                                                             |
+| -------------------------------------------------- | ----------------------------------------------- | ----------------------------------------------------------------------- |
+| Acute moderate bout                                | Brief, modest muscle pulse                      | Supports fuel supply, immune patrol and anti-inflammatory balance       |
+| Acute high-intensity or prolonged bout             | Large, lactate-driven surge                     | Heavy fuel and repair demand, alongside temporary post-bout suppression |
+| Chronic high-intensity training or inflamed tissue | Sustained release from persistent tissue stress | Pro-inflammatory signalling and chronic low-grade inflammation          |
 
-| Pattern | IL-6 release | Net role |
-| --- | --- | --- |
-| Acute moderate bout | Brief, modest muscle pulse | Helpful: metabolic and anti-inflammatory |
-| Acute high-intensity or prolonged bout | Large, lactate-linked surge | Large acute fuel and immune response |
-| Chronic high-intensity training or inflamed tissue | Sustained elevation | Harmful: pro-inflammatory, low-grade inflammation |
+The role of IL-6 depends on both its trigger and how long levels stay raised. A single moderate bout gives a brief pulse supporting fuel supply, immune patrol and an anti-inflammatory state. A single high-intensity or prolonged bout differs in more than size: lactate drives a much larger surge for heavy fuel and minor repair demands, and although IL-6 stays acutely protective itself, it coincides with high stress hormones and [[Exercise and Infection Risk – J-Shaped Curve and Open Window#5. The open window hypothesis|temporary post-bout immune suppression]].
 
-In acute exercise, brief muscle pulses lower TNF-α so the protective metabolic and immune actions above dominate, whether the rise is modest at moderate intensity or large and lactate-linked during hard, prolonged work. With chronic high-intensity training and inadequate recovery, however, persisting muscle and tissue stress shifts IL-6 to a different, pro-inflammatory signalling pathway alongside rising TNF-α, driving low-grade systemic inflammation. This reversal is the **[[IL-6 in Exercise#5. The IL-6 paradox|IL-6 paradox]]**. Whereas transient muscle pulses benefit health, chronically elevated circulating IL-6 from inflamed tissues, including **[[Inflammation – Acute, Chronic and CRP#4. Chronic inflammation|visceral fat]]**, associates with cardiometabolic disease, heightened autoimmunity and inflammation, cancer progression and increased all-cause mortality.
+By contrast, chronic high-intensity training without recovery creates persistent tissue stress, keeping IL-6 elevated and switching it to a different, pro-inflammatory signalling pathway. This reversal is the **[[IL-6 in Exercise#5. The IL-6 paradox|IL-6 paradox]]**: brief muscle pulses protect health, whereas chronically raised IL-6 from inflamed tissues, including **[[Inflammation – Acute, Chronic and CRP#4. Chronic inflammation|visceral fat]]**, links to cardiometabolic disease, heightened autoimmunity and inflammation, cancer progression and increased all-cause mortality.
 
-1. Acute moderate exercise triggers a brief, modest muscle IL-6 pulse with metabolic and anti-inflammatory benefits.
-2. Acute high-intensity or prolonged exercise causes a large, lactate-linked IL-6 surge with acute metabolic and immune effects.
-3. Chronic high-intensity training creates persisting tissue stress, shifting IL-6 to pro-inflammatory signalling alongside TNF-α.
-4. Pro-inflammatory IL-6 signalling in chronic intense training drives low-grade systemic inflammation.
-5. The IL-6 paradox contrasts protective exercise pulses with chronic release from inflamed tissues, including visceral fat.
-6. Chronically elevated IL-6 associates with cardiometabolic disease, heightened autoimmunity and inflammation, cancer progression and all-cause mortality.
+1. The net role of IL-6 depends on its release trigger and how long levels stay elevated.
+2. An acute moderate bout gives a brief muscle pulse supporting fuel supply, immune patrol and anti-inflammatory balance.
+3. An acute intense or prolonged bout adds a lactate-driven surge meeting heavy fuel and minor repair demands.
+4. Although acutely protective itself, intense-bout IL-6 coincides with high stress hormones and temporary post-bout immune suppression.
+5. Chronic high-intensity training with persistent tissue stress switches sustained IL-6 to a different, pro-inflammatory signalling pathway.
+6. The IL-6 paradox contrasts brief protective exercise pulses with chronic release from inflamed tissues like visceral fat.
+7. Chronically raised IL-6 links to cardiometabolic disease, heightened autoimmunity and inflammation, cancer progression and higher mortality.
 
 > [!info] Connecting concepts
 > [[CC07 Cytokines and myokines]] · [[CC08 Chronic inflammation, CRP and exercise]]

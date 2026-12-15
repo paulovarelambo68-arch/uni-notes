@@ -6,13 +6,14 @@
 
 ## A. Same workload but different strain
 
-**Oxygen uptake** (**VO₂**) obeys the **[[CC01 VO2max and the Fick equation#B. The Fick equation|Fick equation]]**, VO₂ = Q × (CaO₂ − CvO₂), where **cardiac output** (**Q**) is blood pumped per minute and **(CaO₂ − CvO₂)** is the **arteriovenous oxygen difference**, the gap between arterial (CaO₂) and venous (CvO₂) oxygen content. Cardiac output equals **heart rate** (**HR**) multiplied by **stroke volume** (**SV**), the blood ejected per beat. At the same absolute workload, both people consume similar oxygen, yet physiological strain differs sharply. Because an endurance athlete has a much higher **[[Oxygen Uptake – VO2, VO2max and the Lactate Threshold#3. The ceiling: VO2max and how it is tested|maximal oxygen uptake]]** (**VO₂max**), typically 65 to 80 against 30 to 40 mL/kg/min, they work at a smaller fraction of capacity and place every system under less strain.
+**Oxygen uptake** (**VO₂**) obeys the **[[CC01 VO2max and the Fick equation#B. The Fick equation|Fick equation]]**, VO₂ = Q × (CaO₂ − CvO₂), where **cardiac output** (**Q**) is blood pumped per minute and **(CaO₂ − CvO₂)** is the **arteriovenous oxygen difference** (arterial minus venous oxygen content). Cardiac output equals **heart rate** (**HR**) times **stroke volume** (**SV**), blood ejected per beat. **[[Oxygen Uptake – VO2, VO2max and the Lactate Threshold#3. The ceiling: VO2max and how it is tested|Maximal oxygen uptake]]** (**VO₂max**) integrates the **respiratory** (lungs) and **cardiovascular** (heart, vessels, blood) systems transporting oxygen with **skeletal muscle** (metabolic system) utilising it. At the same absolute workload, both consume similar oxygen, yet an athlete's higher VO₂max (65 to 80 against 30 to 40 mL/kg/min) means working at a smaller fraction of capacity, placing every system under less strain.
 
 1. Oxygen uptake (VO₂) equals cardiac output (Q) times arteriovenous oxygen difference (CaO₂ − CvO₂).
 2. Cardiac output equals heart rate (HR) multiplied by stroke volume (SV).
-3. At the same absolute workload, trained and untrained people consume similar oxygen, yet physiological demand differs.
-4. Endurance athletes have a higher VO₂max (65 to 80 against 30 to 40 mL/kg/min). [textbook]
-5. Working at a smaller fraction of VO₂max places every organ system under less strain.
+3. VO₂max integrates the respiratory and cardiovascular systems (oxygen transport) with skeletal muscle metabolism (oxygen use).
+4. At the same absolute workload, trained and untrained people consume similar oxygen, yet physiological demand differs.
+5. Endurance athletes have a higher VO₂max (65 to 80 against 30 to 40 mL/kg/min). [textbook]
+6. Working at a smaller fraction of VO₂max places every organ system under less strain.
 
 ## B. Cardiovascular responses
 
@@ -78,7 +79,7 @@ Trained muscle forms less **lactate** and clears more, keeping blood lactate low
 
 ## E. How the adaptations benefit the athlete
 
-Together, these adaptations make any submaximal task cost less, with lower HR, lower ventilation, less blood lactate and a lower **rating of perceived exertion** (**RPE**). A larger maximal Q and wider oxygen extraction raise VO₂max, giving the athlete a higher aerobic ceiling for peak work. Higher lactate and ventilatory thresholds let them sustain a larger fraction of that ceiling without heavy anaerobic strain. Glycogen sparing, slower acid buildup and trained respiratory muscles delay fatigue, while enhanced parasympathetic tone speeds HR recovery. However, these gains are reversible: **[[CC02 Training adaptations, time course and detraining#C. Detraining|detraining]]** (stopping training) reduces endurance within 1 to 2 weeks and can cut VO₂max by up to 20% after 4 weeks.
+Together, these adaptations make any submaximal task cost less, with lower HR, lower ventilation, less blood lactate and a lower **rating of perceived exertion** (**RPE**). A larger maximal Q and wider oxygen extraction raise VO₂max, giving the athlete a higher aerobic ceiling for peak work. Higher lactate and ventilatory thresholds let them sustain a larger fraction of that ceiling without heavy anaerobic strain. Glycogen sparing, slower acid buildup and trained respiratory muscles delay fatigue, while enhanced parasympathetic tone speeds HR recovery. Although these gains are reversible: **[[CC02 Training adaptations, time course and detraining#C. Detraining|detraining]]** (stopping training) reduces endurance within 1 to 2 weeks and can cut VO₂max by up to 20% after 4 weeks.
 
 1. Submaximal tasks cost less, with lower HR, ventilation, blood lactate and perceived exertion (RPE).
 2. Greater maximal Q and oxygen extraction raise VO₂max, lifting the athlete's aerobic ceiling.

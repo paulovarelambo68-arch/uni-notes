@@ -13,8 +13,6 @@ Exercise exerts systemic effects partly by modulating the differentiation, traff
 3. Nieman's J-shaped curve links exercise workload to upper respiratory tract infection (URTI) risk.
 4. Moderate workloads associate with improved immunosurveillance and lower URTI risk than being sedentary.
 5. Unusually high workloads associate with reduced immunosurveillance and increased URTI risk.
-6. Sketch axes: exercise amount and intensity (sedentary, moderate, very high) against URTI risk (below, average, above).
-7. Draw the curve starting at average, dipping below average at moderate, and rising steeply at very high.
 
 ## B. Evidence for the two arms
 
